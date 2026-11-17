@@ -6,6 +6,60 @@
 // Ao editar o conteúdo de um post, atualize ATUALIZADO[slug]. Post novo: entra sozinho pelo fallback.
 
 const PUBLICADO: Record<string, string> = {
+  // pautas da pesquisa de termos (17/11/2026)
+  'tirzepatida-em-quanto-tempo-comeca-a-fazer-efeito': '2026-11-17',
+  'a-partir-de-quantas-doses-o-mounjaro-faz-efeito': '2026-11-17',
+  'rybelsus-para-que-serve-doses-e-se-emagrece': '2026-11-17',
+  'ozempic-emagrece-quantos-quilos': '2026-11-17',
+  'wegovy-emagrece-quantos-quilos': '2026-11-17',
+  'mounjaro-kwikpen-como-funciona-quantas-doses': '2026-11-17',
+  'quanto-tempo-dura-o-tratamento-com-mounjaro': '2026-11-17',
+  'mounjaro-queima-gordura-abdominal-e-visceral': '2026-11-17',
+  'vale-a-pena-emagrecer-com-mounjaro': '2026-11-17',
+  'mounjaro-da-sono-e-cansaco': '2026-11-17',
+  'mounjaro-da-dor-de-cabeca-e-tontura': '2026-11-17',
+  'mounjaro-da-dor-no-corpo-e-nas-pernas': '2026-11-17',
+  'mounjaro-da-diarreia-o-que-fazer': '2026-11-17',
+  'mounjaro-causa-pancreatite-sinais-de-alerta': '2026-11-17',
+  'mounjaro-causa-pedra-na-vesicula': '2026-11-17',
+  'azia-gases-e-arrotos-com-mounjaro': '2026-11-17',
+  'mounjaro-causa-insonia-ou-ansiedade': '2026-11-17',
+  'mounjaro-e-libido': '2026-11-17',
+  'mounjaro-pressao-alta-e-coracao': '2026-11-17',
+  'mounjaro-causa-cancer-o-que-a-bula-diz': '2026-11-17',
+  'mounjaro-da-espinha-efeitos-na-pele': '2026-11-17',
+  'mounjaro-pode-causar-hipoglicemia': '2026-11-17',
+  'tomando-mounjaro-posso-comer-doce-pizza-macarrao': '2026-11-17',
+  'mounjaro-e-jejum-intermitente': '2026-11-17',
+  'mounjaro-com-outros-remedios': '2026-11-17',
+  'mounjaro-com-whey-e-creatina': '2026-11-17',
+  'posso-doar-sangue-tomando-mounjaro': '2026-11-17',
+  'mounjaro-e-menstruacao': '2026-11-17',
+  'mounjaro-amamentando-e-quando-engravidar': '2026-11-17',
+  'mounjaro-para-homem': '2026-11-17',
+  'quem-pode-prescrever-e-aplicar-mounjaro': '2026-11-17',
+  'mounjaro-natural-funciona': '2026-11-17',
+  'ozempic-face-flacidez-no-emagrecimento': '2026-11-17',
+  'retatrutida-ou-tirzepatida-qual-a-diferenca': '2026-11-17',
+  'mounjaro-ou-saxenda-e-zepbound': '2026-11-17',
+  'reposicao-hormonal-emagrece-peso-na-menopausa': '2026-11-17',
+  'whey-emagrece-ou-engorda-e-a-creatina': '2026-11-17',
+  'nao-consigo-emagrecer-causas-mais-comuns': '2026-11-17',
+  'bariatrica-ou-mounjaro-como-se-decide': '2026-11-17',
+  'lipedema-tem-cura': '2026-11-17',
+  'qual-medico-trata-lipedema': '2026-11-17',
+  'lipedema-celulite-ou-linfedema-diferenca': '2026-11-17',
+  'lipedema-grau-1-como-reconhecer': '2026-11-17',
+  'cirurgia-de-lipedema-quando-e-indicada': '2026-11-17',
+  'musculacao-e-exercicio-no-lipedema': '2026-11-17',
+  'balanca-de-bioimpedancia-e-confiavel': '2026-11-17',
+  'bioimpedancia-como-e-feito-quanto-tempo-demora': '2026-11-17',
+  'bioimpedancia-dexa-ou-medidas-diferenca': '2026-11-17',
+  'gordura-no-figado-graus-sintomas-tem-cura': '2026-11-17',
+  'pre-diabetes-o-que-comer-e-o-que-evitar': '2026-11-17',
+  'pre-diabetes-tem-cura-quanto-tempo-para-reverter': '2026-11-17',
+  'resistencia-a-insulina-qual-medico-exames-como-reverter': '2026-11-17',
+  'gordura-visceral-ou-subcutanea-diferenca': '2026-11-17',
   // pautas sensíveis, escritas pela bula (17/11/2026)
   'mounjaro-5-mg-em-quanto-tempo-faz-efeito': '2026-11-17',
   'quem-nao-pode-tomar-mounjaro': '2026-11-17',
@@ -98,6 +152,7 @@ const PUBLICADO: Record<string, string> = {
 }
 
 const ATUALIZADO: Record<string, string> = {
+  'endocrinologista-nutrologo-medico-emagrecimento': '2026-11-17', // título como a busca: qual médico procurar
   // 13/11: bloco "na prática do consultório" (respostas da Dra. Isabel)
   'primeira-dose-mounjaro-o-que-esperar': '2026-11-13',
   'tomei-mounjaro-e-nao-senti-nada': '2026-11-13',
@@ -126,7 +181,6 @@ const ATUALIZADO: Record<string, string> = {
   'primeira-consulta-medica-emagrecimento': '2026-10-29', // resposta rápida + FAQ (padrão 2.0)
   'glp1-medicamentos-injetaveis-emagrecer': '2026-10-29', // resposta rápida + FAQ (padrão 2.0)
   'como-funciona-acompanhamento-medico-emagrecimento': '2026-10-29', // resposta rápida + FAQ (padrão 2.0)
-  'endocrinologista-nutrologo-medico-emagrecimento': '2026-10-29', // resposta rápida + FAQ (padrão 2.0)
   'obesidade-e-uma-doenca': '2026-10-29', // resposta rápida + FAQ (padrão 2.0)
   'medica-emagrecimento-sao-jose': '2026-10-09', // resposta rápida + onde fica + FAQ (São José)
   'aplicacao-tirzepatida-sao-jose': '2026-10-09', // resposta rápida + onde fica + FAQ (São José)

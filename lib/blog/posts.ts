@@ -3,6 +3,13 @@ import { POSTS_3 } from './posts-3'
 import { POSTS_4 } from './posts-4'
 import { POSTS_5 } from './posts-5'
 import { POSTS_6 } from './posts-6'
+import { POSTS_7 } from './posts-7'
+import { POSTS_8 } from './posts-8'
+import { POSTS_9 } from './posts-9'
+import { POSTS_10 } from './posts-10'
+import { POSTS_11 } from './posts-11'
+import { POSTS_12 } from './posts-12'
+import { POSTS_13 } from './posts-13'
 import { G_ESCADA_MOUNJARO, G_SURMOUNT1 } from './graficos'
 
 export type Post = {
@@ -150,13 +157,13 @@ export const POSTS: Post[] = [
   {
     slug: 'endocrinologista-nutrologo-medico-emagrecimento',
     num: 4,
-    title: 'Endocrinologista, Nutrólogo ou Médico do Emagrecimento: Qual Procurar?',
-    shortTitle: 'Endocrinologista, Nutrólogo ou Médico do Emagrecimento?',
+    title: 'Qual Médico Procurar para Emagrecer? Endocrinologista, Nutrólogo e Outros',
+    shortTitle: 'Qual Médico Procurar para Emagrecer',
     intro: 'Você quer tratar o peso com acompanhamento médico, mas não sabe qual especialidade procurar. A confusão é comum, e entender as diferenças ajuda a fazer a escolha certa para o seu caso.',
     category: 'Especialidades',
     readTime: '5 min',
     date: 'Julho 2026',
-    metaDesc: 'Endocrinologista, nutrólogo ou médico de emagrecimento: o que cada um faz e quem procurar para tratar o peso com segurança. Dra. Isabel Aragão, São José/SC.',
+    metaDesc: 'Qual médico procurar para emagrecer: o que faz o endocrinologista, o nutrólogo e o médico dedicado à obesidade, e como escolher para o seu caso.',
     related: ['medica-emagrecimento-sao-jose', 'quando-procurar-medico-para-emagrecer', 'como-funciona-acompanhamento-medico-emagrecimento', 'primeira-consulta-medica-emagrecimento'],
     faq: [
       { q: 'Preciso de endocrinologista para emagrecer?', a: 'Só quando há suspeita de doença hormonal, como hipotireoidismo ou síndrome dos ovários policísticos. Na maioria dos casos de obesidade não há uma causa endócrina isolada.' },
@@ -1752,6 +1759,13 @@ ${G_SURMOUNT1}
   ...POSTS_4,
   ...POSTS_5,
   ...POSTS_6,
+  ...POSTS_7,
+  ...POSTS_8,
+  ...POSTS_9,
+  ...POSTS_10,
+  ...POSTS_11,
+  ...POSTS_12,
+  ...POSTS_13,
 ]
 
 export function getPost(slug: string): Post | undefined {
