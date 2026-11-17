@@ -6,6 +6,20 @@
 // Ao editar o conteúdo de um post, atualize ATUALIZADO[slug]. Post novo: entra sozinho pelo fallback.
 
 const PUBLICADO: Record<string, string> = {
+  // pautas sensíveis, escritas pela bula (17/11/2026)
+  'mounjaro-5-mg-em-quanto-tempo-faz-efeito': '2026-11-17',
+  'quem-nao-pode-tomar-mounjaro': '2026-11-17',
+  'como-aumentar-a-dose-do-mounjaro': '2026-11-17',
+  'da-para-ficar-na-dose-de-2-5-ou-5-mg-de-mounjaro': '2026-11-17',
+  'parar-o-mounjaro-o-peso-volta': '2026-11-17',
+  'mounjaro-anticoncepcional-e-gravidez': '2026-11-17',
+  'mounjaro-antes-de-cirurgia-endoscopia-e-anestesia': '2026-11-17',
+  'mounjaro-15-mg-para-quem-e-a-dose-maxima': '2026-11-17',
+  'trocar-ozempic-ou-wegovy-por-mounjaro': '2026-11-17',
+  'sibutramina-ou-caneta-emagrecedora-o-que-muda': '2026-11-17',
+  'dieta-para-lipedema-o-que-tem-evidencia': '2026-11-17',
+  'mounjaro-ajuda-no-lipedema': '2026-11-17',
+  'pre-diabetes-e-peso-quando-tratar': '2026-11-17',
   // ondas 2, 3 e 4 do plano de conteúdo (09/11/2026)
   'esqueci-a-dose-do-mounjaro-o-que-fazer': '2026-11-09',
   'onde-aplicar-o-mounjaro-barriga-coxa-ou-braco': '2026-11-09',
@@ -120,7 +134,7 @@ const ATUALIZADO: Record<string, string> = {
   'bioimpedancia-sao-jose-sc': '2026-10-09', // resposta rápida + onde fica + FAQ (São José)
   'aplicacao-injecao-emagrecer-sao-jose': '2026-10-09', // resposta rápida + onde fica + FAQ (São José)
   'perda-de-peso-saudavel-quantos-kg-por-mes': '2026-11-17', // molde 3.0: 3/4/5 kg em 1 mês, 3 e 6 meses, gordura; // expansão 2.0: tabela por peso, com/sem medicação, sinais, FAQ 7
-  'quanto-tempo-mounjaro-faz-efeito': '2026-11-13', // 13/11 bloco de consultório; 3.0: quadro horas/dias/semanas, seções por família de busca (horas, 1ª dose, duração da dose, tirzepatida), FAQ 9
+  'quanto-tempo-mounjaro-faz-efeito': '2026-11-17', // 17/11 gráficos; // 13/11 bloco de consultório; 3.0: quadro horas/dias/semanas, seções por família de busca (horas, 1ª dose, duração da dose, tirzepatida), FAQ 9
   'bioimpedancia-o-que-e': '2026-10-29', // resposta rápida + FAQ (padrão 2.0)
   'emagrecimento-apos-40-anos': '2026-10-29', // resposta rápida + FAQ (padrão 2.0)
   'por-que-dieta-sozinha-falha': '2026-10-29', // resposta rápida + FAQ (padrão 2.0)

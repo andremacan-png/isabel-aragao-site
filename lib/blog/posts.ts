@@ -2,6 +2,8 @@ import { POSTS_2 } from './posts-2'
 import { POSTS_3 } from './posts-3'
 import { POSTS_4 } from './posts-4'
 import { POSTS_5 } from './posts-5'
+import { POSTS_6 } from './posts-6'
+import { G_ESCADA_MOUNJARO, G_SURMOUNT1 } from './graficos'
 
 export type Post = {
   slug: string
@@ -1320,10 +1322,12 @@ export const POSTS: Post[] = [
 
 <h3>De 6 meses a 1 ano e meio</h3>
 <p>O ritmo de perda desacelera naturalmente, e isso não é falha do medicamento: quanto menos peso sobra para perder, mais devagar ele sai. No estudo SURMOUNT-1, com 72 semanas de tratamento, a perda média foi de 15% com 5 mg, 19,5% com 10 mg e 20,9% com 15 mg, contra 3,1% no grupo que recebeu placebo e fez só mudança de hábitos. O resultado tende a se estabilizar entre 12 e 18 meses.</p>
+${G_SURMOUNT1}
 <p><strong>Quer ver com os seus números?</strong> Use o <a href="/simulador-perda-de-peso">simulador de perda de peso</a> ou simule aqui mesmo:</p>
 <!--SIMULADOR-->
 
 <h2>Em quanto tempo cada dose faz efeito: 2,5 mg, 5 mg, 7,5 mg, 10 mg e 15 mg</h2>
+${G_ESCADA_MOUNJARO}
 <table>
   <thead><tr><th>Dose semanal</th><th>Quando costuma ser usada</th><th>O que esperar</th></tr></thead>
   <tbody>
@@ -1687,6 +1691,7 @@ export const POSTS: Post[] = [
 
 <h2>Mounjaro emagrece quantos quilos: a média em kg</h2>
 <p>No estudo SURMOUNT-1, com 72 semanas de tratamento, a perda média de peso foi de cerca de 15% com 5 mg, 19,5% com 10 mg e 20,9% com 15 mg. Em quilos, isso depende do peso inicial:</p>
+${G_SURMOUNT1}
 <table>
   <thead><tr><th>Peso inicial</th><th>15% (média com 5 mg)</th><th>20% (média com 10 a 15 mg)</th></tr></thead>
   <tbody>
@@ -1746,6 +1751,7 @@ export const POSTS: Post[] = [
   ...POSTS_3,
   ...POSTS_4,
   ...POSTS_5,
+  ...POSTS_6,
 ]
 
 export function getPost(slug: string): Post | undefined {

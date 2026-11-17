@@ -2,6 +2,7 @@
 // Só as pautas que não dependem de validação prévia da Dra. Mesmas regras de texto do posts-3.ts.
 import type { Post } from './posts'
 import { FECHO } from './posts-3'
+import { G_SURMOUNT5, G_ESCADA_WEGOVY, G_STEP1 } from './graficos'
 
 export const POSTS_5: Post[] = [
   {
@@ -43,7 +44,8 @@ export const POSTS_5: Post[] = [
 <p>Os números são médias de grupos de pacientes em estudos, com dieta e atividade física associadas. Não são previsão individual.</p>
 
 <h2>Qual emagrece mais</h2>
-<p>O estudo SURMOUNT-5 comparou os dois diretamente por 72 semanas, em adultos com obesidade sem diabetes. A perda média foi de cerca de 20% do peso com tirzepatida e de cerca de 14% com semaglutida. Os dois grupos tiveram resultado expressivo.</p>
+<p>O estudo SURMOUNT-5 comparou os dois diretamente por 72 semanas, em adultos com obesidade sem diabetes. A perda média foi de 20,2% do peso com tirzepatida e de 13,7% com semaglutida. Os dois grupos tiveram resultado expressivo.</p>
+${G_SURMOUNT5}
 <p>Média não é destino. Há pessoas que respondem muito bem à semaglutida e pessoas que respondem pouco à tirzepatida. O que se vê no consultório é resposta individual.</p>
 
 <h2>O que a semaglutida tem a seu favor</h2>
@@ -156,6 +158,7 @@ ${FECHO}
 <p>O Wegovy tem uma subida de dose longa, de propósito. Quem sabe disso desde o começo atravessa os primeiros meses com menos ansiedade.</p>
 
 <h2>O efeito do Wegovy dose a dose</h2>
+${G_ESCADA_WEGOVY}
 <table>
   <thead><tr><th>Período de referência</th><th>Dose semanal</th><th>O que esperar</th></tr></thead>
   <tbody>
@@ -176,6 +179,7 @@ ${FECHO}
 
 <h2>O que os estudos mostram</h2>
 <p>No STEP 1, com 68 semanas de tratamento, a perda média foi de cerca de 15% do peso inicial, contra cerca de 2% no grupo placebo, todos com orientação de dieta e atividade física. A curva foi mais acentuada nos primeiros meses e estabilizou depois de um ano.</p>
+${G_STEP1}
 <!--CTA-->
 
 <h2>Por que tanta calma para subir</h2>

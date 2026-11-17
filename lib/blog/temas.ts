@@ -33,6 +33,7 @@ export const TEMAS: Tema[] = [
       'mounjaro-e-alcool-pode-beber', 'nausea-com-mounjaro-o-que-comer-e-o-que-evitar', 'prisao-de-ventre-com-mounjaro',
       'o-que-comer-usando-mounjaro', 'perda-de-massa-muscular-com-canetas-como-evitar', 'queda-de-cabelo-emagrecimento-canetas',
       'mounjaro-ou-wegovy-qual-a-diferenca',
+      'mounjaro-5-mg-em-quanto-tempo-faz-efeito', 'quem-nao-pode-tomar-mounjaro', 'como-aumentar-a-dose-do-mounjaro', 'da-para-ficar-na-dose-de-2-5-ou-5-mg-de-mounjaro', 'parar-o-mounjaro-o-peso-volta', 'mounjaro-anticoncepcional-e-gravidez', 'mounjaro-antes-de-cirurgia-endoscopia-e-anestesia', 'mounjaro-15-mg-para-quem-e-a-dose-maxima', 'trocar-ozempic-ou-wegovy-por-mounjaro', 'sibutramina-ou-caneta-emagrecedora-o-que-muda',
       'quanto-emagrece-com-injetavel',
       'mounjaro-ou-ozempic-qual-escolher',
       'efeitos-colaterais-mounjaro-tirzepatida',
@@ -51,7 +52,7 @@ export const TEMAS: Tema[] = [
       { q: 'Preciso ir à clínica para aplicar?', a: 'Não é obrigatório. A aplicação é simples e a paciente aprende na consulta. Quem prefere pode aplicar na clínica com a enfermeira, em São José, com horário marcado.' },
       { q: 'Quanto custa o tratamento?', a: 'O medicamento é comprado na farmácia e o preço varia por dose e apresentação. Na consulta a médica explica as doses, o que entra além do medicamento e como o custo muda ao longo dos meses.' },
     ],
-    atualizadoEm: '2026-11-09',
+    atualizadoEm: '2026-11-17',
   },
   {
     slug: 'semaglutida',
@@ -67,7 +68,7 @@ export const TEMAS: Tema[] = [
       { q: 'O genérico já está na farmácia?', a: 'A Anvisa registrou os primeiros genéricos em agosto de 2026 (EMS e Germed). A chegada às farmácias e o preço dependem de cada laboratório e da definição da CMED. Pela lei, o genérico precisa custar pelo menos 35% menos que o produto de referência.' },
       { q: 'Semaglutida ou tirzepatida: qual é melhor?', a: 'Nos estudos, a tirzepatida levou a uma perda de peso média maior, mas resposta, efeitos colaterais, custo e doenças associadas pesam na escolha. A decisão é individual e feita na consulta.' },
     ],
-    atualizadoEm: '2026-11-09',
+    atualizadoEm: '2026-11-17',
   },
   {
     slug: 'lipedema',
@@ -77,13 +78,13 @@ export const TEMAS: Tema[] = [
     resumo: 'Sintomas, diferença para gordura localizada e como é o tratamento.',
     resposta: 'Lipedema é uma doença do tecido gorduroso que atinge quase só mulheres, com acúmulo desproporcional nas pernas e às vezes nos braços, dor ao toque, facilidade para hematomas e pouca resposta a dieta. Não é obesidade nem gordura localizada comum, embora possa coexistir com as duas. O diagnóstico é clínico e o tratamento combina controle do peso, atividade física, compressão e, em alguns casos, medicamentos e cirurgia.',
     intro: 'Os artigos deste tema ajudam a reconhecer o lipedema e a entender o que o acompanhamento médico com a Dra. Isabel Aragão (CRM-SC 26139) pode fazer. Novos artigos sobre os estágios da doença e a relação com os medicamentos injetáveis estão no calendário.',
-    posts: ['lipedema-sintomas-como-saber-se-voce-tem', 'lipedema-ou-gordura-localizada', 'lipedema-nas-pernas-e-nos-bracos-estagios', 'lipedema-florianopolis-tratamento'],
+    posts: ['lipedema-sintomas-como-saber-se-voce-tem', 'lipedema-ou-gordura-localizada', 'lipedema-nas-pernas-e-nos-bracos-estagios', 'dieta-para-lipedema-o-que-tem-evidencia', 'mounjaro-ajuda-no-lipedema', 'lipedema-florianopolis-tratamento'],
     faq: [
       { q: 'Lipedema tem cura?', a: 'Não há cura, mas há tratamento que controla a dor, reduz a progressão e melhora a qualidade de vida. Quanto mais cedo o diagnóstico, melhor a resposta.' },
       { q: 'Emagrecer resolve o lipedema?', a: 'Emagrecer ajuda, principalmente quando há obesidade junto, mas a gordura do lipedema responde menos à dieta do que a gordura comum. Por isso o tratamento é combinado.' },
       { q: 'Qual médico trata lipedema?', a: 'O diagnóstico e o acompanhamento clínico podem ser feitos por médica com experiência em obesidade e composição corporal. Quando há indicação de cirurgia, a paciente é encaminhada ao cirurgião.' },
     ],
-    atualizadoEm: '2026-11-09',
+    atualizadoEm: '2026-11-17',
   },
   {
     slug: 'bioimpedancia',
@@ -99,7 +100,7 @@ export const TEMAS: Tema[] = [
       { q: 'A bioimpedância substitui a balança?', a: 'Não substitui, complementa. A balança mostra o peso total; a bioimpedância mostra do que ele é feito. As duas juntas orientam o tratamento.' },
       { q: 'O exame é feito na consulta?', a: 'Sim. Na primeira consulta e nas reavaliações, sem custo separado, na clínica em São José.' },
     ],
-    atualizadoEm: '2026-11-09',
+    atualizadoEm: '2026-11-17',
   },
   {
     slug: 'por-que-o-peso-sobe',
@@ -114,7 +115,7 @@ export const TEMAS: Tema[] = [
       'por-que-dieta-sozinha-falha',
       'efeito-sanfona-por-que-o-peso-volta',
       'hormonios-ganho-de-peso', 'resistencia-a-insulina-ganho-de-peso',
-      'metabolismo-lento-existe', 'plato-no-emagrecimento-por-que-o-peso-para', 'obesidade-grau-1-2-e-3-o-que-muda-no-tratamento',
+      'metabolismo-lento-existe', 'plato-no-emagrecimento-por-que-o-peso-para', 'obesidade-grau-1-2-e-3-o-que-muda-no-tratamento', 'pre-diabetes-e-peso-quando-tratar',
       'emagrecimento-apos-40-anos',
       'menopausa-ganho-de-peso',
       'compulsao-alimentar-noite',
@@ -125,7 +126,7 @@ export const TEMAS: Tema[] = [
       { q: 'Por que o peso volta depois da dieta?', a: 'Depois de emagrecer, o corpo reduz o gasto de energia e aumenta os hormônios da fome, e esse efeito dura meses ou anos. Sem acompanhamento e, em alguns casos, sem medicamento, o reganho é a regra, não a exceção.' },
       { q: 'Quantos quilos por mês é saudável perder?', a: 'Em geral de 0,5 a 1% do peso por semana, o que dá de 2 a 4 kg por mês para a maioria das pessoas. Mais rápido que isso costuma significar perda de músculo e água.' },
     ],
-    atualizadoEm: '2026-11-09',
+    atualizadoEm: '2026-11-17',
   },
   {
     slug: 'grande-florianopolis',
@@ -153,7 +154,7 @@ export const TEMAS: Tema[] = [
       { q: 'Preciso de encaminhamento?', a: 'Não. O atendimento é particular e a consulta é marcada direto pelo WhatsApp (48) 99159-3468.' },
       { q: 'Atende online?', a: 'Sim, para quem não pode ir presencialmente. A bioimpedância, por exigir o aparelho, é feita só na clínica.' },
     ],
-    atualizadoEm: '2026-11-09',
+    atualizadoEm: '2026-11-17',
   },
 ]
 

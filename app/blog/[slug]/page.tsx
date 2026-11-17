@@ -9,6 +9,7 @@ import { publicadoEm, atualizadoEm } from '@/lib/blog/lastmod'
 import { TEMAS, temaDoPost, postsDoTema } from '@/lib/blog/temas'
 import { CLINICA, MEDICA, SITE } from '@/lib/entidade'
 import { chamadaDoPost } from '@/lib/blog/chamadas'
+import { CSS_GRAFICOS } from '@/lib/blog/graficos'
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -250,7 +251,7 @@ export default async function BlogPost({ params }: Props) {
 
   return (
     <>
-      <style>{STYLES}</style>
+      <style>{STYLES + CSS_GRAFICOS}</style>
       <div className="bp">
         {/* NAV */}
         <nav className="bp-nav">

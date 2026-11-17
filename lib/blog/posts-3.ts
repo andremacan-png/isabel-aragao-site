@@ -3,6 +3,7 @@
 // Regras de texto: perguntas de dose, tempo e troca respondem com a referência da bula e dos estudos
 // E dizem que cada caso é avaliado em consulta; sem travessão; sem promessa de resultado; sem preço.
 import type { Post } from './posts'
+import { graficoSemana } from './graficos'
 
 export const FECHO = `<p>A Dra. Isabel Aragão (CRM-SC 26139) atende em São José/SC e por teleconsulta para pacientes de todo o Brasil. A avaliação inclui histórico, exames e, no atendimento presencial, bioimpedância. A clínica não vende o medicamento: quando há indicação, a paciente compra na farmácia com a receita.</p>`
 
@@ -40,6 +41,7 @@ export const POSTS_3: Post[] = [
     <tr><td><strong>Dias 6 e 7</strong></td><td>Nível mais baixo. A fome pode voltar um pouco, principalmente no primeiro mês.</td></tr>
   </tbody>
 </table>
+${graficoSemana()}
 <p>São referências gerais. Há quem não perceba diferença nenhuma entre os dias e quem sinta bastante.</p>
 
 <h2>Por que a aplicação é semanal</h2>
@@ -188,6 +190,7 @@ ${FECHO}
     <tr><td><strong>Depois de 72 horas</strong></td><td>O nível cai devagar ao longo da semana. A meia-vida é de cerca de 5 dias.</td></tr>
   </tbody>
 </table>
+${graficoSemana()}
 <p>Os números são da bula. A percepção de cada pessoa varia com a dose, o tempo de tratamento e a sensibilidade individual.</p>
 
 <h2>Por que o efeito não é imediato</h2>
