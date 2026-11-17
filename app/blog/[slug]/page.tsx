@@ -8,6 +8,7 @@ import { POSTS, getPost, getRelatedPosts } from '@/lib/blog/posts'
 import { publicadoEm, atualizadoEm } from '@/lib/blog/lastmod'
 import { TEMAS, temaDoPost, postsDoTema } from '@/lib/blog/temas'
 import { CLINICA, MEDICA, SITE } from '@/lib/entidade'
+import { chamadaDoPost } from '@/lib/blog/chamadas'
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -34,12 +35,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 const WA_BASE = 'https://wa.me/5548991593468'
 const WA_NAV = `${WA_BASE}?text=Ol%C3%A1!%20Vi%20o%20blog%20e%20gostaria%20de%20agendar%20uma%20consulta.`
-const WA_FINAL = `${WA_BASE}?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20a%20Dra.%20Isabel.`
 const WA_SIDEBAR = `${WA_BASE}?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20emagrecimento.`
-
-function waForPost(title: string) {
-  return `${WA_BASE}?text=${encodeURIComponent(`Olá! Li o artigo "${title}" e gostaria de saber mais.`)}`
-}
 
 const STYLES = `
 .bp-content table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0 18px;display:block;overflow-x:auto;}
@@ -175,7 +171,9 @@ export default async function BlogPost({ params }: Props) {
   const tema = temaDoPost(post.slug)
   const capa = capaDoPost(post.slug)
   const irmaos = tema ? postsDoTema(tema).filter((p) => p.slug !== post.slug).slice(0, 6) : []
-  const waMid = waForPost(post.title)
+  // chamada por tipo de leitor (quem já usa, quem está decidindo, local, lipedema, bioimpedância)
+  const chamada = chamadaDoPost(post, tema?.slug)
+  const waMid = `${WA_BASE}?text=${encodeURIComponent(chamada.mensagem)}`
 
   // Split content at <!--CTA--> marker; <!--SIMULADOR--> (opcional) coloca o simulador compacto no ponto do texto
   const [before, after] = post.content.split('<!--CTA-->')
@@ -282,10 +280,10 @@ export default async function BlogPost({ params }: Props) {
 
               {/* MID-ARTICLE CTA */}
               <div className="bp-cta-box">
-                <div className="bp-cta-ey">Dra. Isabel Aragão · São José/SC</div>
-                <h3>Quer saber se o tratamento médico é para você?</h3>
-                <p>A primeira conversa é sem compromisso. Nossa equipe explica como funciona a avaliação e tira todas as suas dúvidas.</p>
-                <a href={waMid} className="bp-cta-btn">💬 Conversar no WhatsApp</a>
+                <div className="bp-cta-ey">{chamada.olho}</div>
+                <h3>{chamada.titulo}</h3>
+                <p>{chamada.texto}</p>
+                <a href={waMid} className="bp-cta-btn" data-chamada={chamada.tipo}>{chamada.botao}</a>
               </div>
 
               {/* CONTENT AFTER CTA */}
@@ -307,10 +305,10 @@ export default async function BlogPost({ params }: Props) {
               {/* CTA FINAL */}
               <div className="bp-cta-final">
                 <div>
-                  <h3>Agende sua avaliação com a Dra. Isabel</h3>
-                  <p>Consulta presencial em São José/SC. Bioimpedância, avaliação completa e plano individualizado.</p>
+                  <h3>{chamada.fimTitulo}</h3>
+                  <p>{chamada.fimTexto}</p>
                 </div>
-                <a href={WA_FINAL} className="bp-wa-btn">💬 Falar no WhatsApp</a>
+                <a href={waMid} className="bp-wa-btn" data-chamada={chamada.tipo}>💬 Falar no WhatsApp</a>
               </div>
 
               {/* AUTHOR */}
@@ -418,10 +416,10 @@ export default async function BlogPost({ params }: Props) {
         {/* MOBILE STICKY */}
         <div className="bp-mob">
           <div className="bp-mob-txt">
-            Consulta com a Dra. Isabel
-            <small>São José/SC · Sem compromisso inicial</small>
+            {chamada.barraTitulo}
+            <small>{chamada.barraSub}</small>
           </div>
-          <a href={WA_NAV} className="bp-mob-btn">💬 WhatsApp</a>
+          <a href={waMid} className="bp-mob-btn" data-chamada={chamada.tipo}>💬 WhatsApp</a>
         </div>
       </div>
     </>
