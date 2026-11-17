@@ -116,6 +116,15 @@ const STYLES = `
   .bp-content .resposta strong{color:var(--text);}
   .bp-content .pratica{background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--roxo-mid);border-radius:0 12px 12px 0;padding:14px 18px;margin:20px 0 24px;font-size:15.5px;line-height:1.6;}
   .bp-content .pratica strong{color:var(--text);}
+  .bp-content h2{scroll-margin-top:76px;}
+  .bp-content .indice{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 18px;margin:0 0 24px;font-size:14.5px;}
+  .bp-content .indice strong{display:block;font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:6px;}
+  .bp-content .indice ol{margin:0;padding-left:20px;}
+  .bp-content .indice li{padding:3px 0;line-height:1.45;}
+  .bp-content .indice a{color:var(--text);text-decoration:none;font-weight:600;}
+  .bp-content .indice a:hover{color:var(--ambar);}
+  .bp-insta{display:inline-block;margin-top:10px;font-size:13px;font-weight:800;color:var(--ambar);text-decoration:none;}
+  .bp-insta:hover{text-decoration:underline;}
   /* FAQ */
   .bp-faq{margin-top:40px;}
   .bp-faq-title{font-size:13px;font-weight:800;color:var(--text);margin-bottom:14px;text-transform:uppercase;letter-spacing:.08em;}
@@ -176,7 +185,25 @@ export default async function BlogPost({ params }: Props) {
   const waMid = `${WA_BASE}?text=${encodeURIComponent(chamada.mensagem)}`
 
   // Split content at <!--CTA--> marker; <!--SIMULADOR--> (opcional) coloca o simulador compacto no ponto do texto
-  const [before, after] = post.content.split('<!--CTA-->')
+  // Índice clicável: dá id a cada h2 e monta a lista "Neste artigo" logo depois da resposta rápida
+  const usados = new Set<string>()
+  const indice: { id: string; texto: string }[] = []
+  let conteudo = post.content.replace(/<h2>([\s\S]*?)<\/h2>/g, (_m, inner: string) => {
+    const texto = inner.replace(/<[^>]+>/g, '').trim()
+    let id = texto.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60)
+    while (usados.has(id)) id += '-2'
+    usados.add(id)
+    indice.push({ id, texto })
+    return `<h2 id="${id}">${inner}</h2>`
+  })
+  if (indice.length >= 4) {
+    const lista = `<nav class="indice" aria-label="Neste artigo"><strong>Neste artigo</strong><ol>${indice.map((i) => `<li><a href="#${i.id}">${i.texto}</a></li>`).join('')}</ol></nav>`
+    const fimResposta = conteudo.indexOf('</div>')
+    conteudo = conteudo.includes('class="resposta"') && fimResposta > -1
+      ? conteudo.slice(0, fimResposta + 6) + lista + conteudo.slice(fimResposta + 6)
+      : lista + conteudo
+  }
+  const [before, after] = conteudo.split('<!--CTA-->')
   const temSimulador = post.content.includes('<!--SIMULADOR-->')
   const [beforeA, beforeB] = (before ?? '').split('<!--SIMULADOR-->')
   const [afterA, afterB] = (after ?? '').split('<!--SIMULADOR-->')
@@ -318,7 +345,8 @@ export default async function BlogPost({ params }: Props) {
                   <div className="bp-author-lbl">Sobre a autora</div>
                   <div className="bp-author-name">Dra. Isabel Aragão</div>
                   <div className="bp-author-crm">CRM-SC 26139 · Médica especialista em emagrecimento e obesidade</div>
-                  <p className="bp-author-bio">Atende em São José/SC com foco em tratamento individualizado de obesidade e emagrecimento. Abordagem baseada em evidências — avaliação completa, bioimpedância e acompanhamento de perto.</p>
+                  <p className="bp-author-bio">Atende em São José/SC com foco em tratamento individualizado de obesidade e emagrecimento. Abordagem baseada em evidências: avaliação completa, bioimpedância e acompanhamento de perto.</p>
+                  <a className="bp-insta" href={CLINICA.instagram} target="_blank" rel="noopener">Siga a Dra. Isabel no Instagram: @dra.isabelaragao →</a>
                 </div>
               </div>
 

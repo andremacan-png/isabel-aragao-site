@@ -5,7 +5,7 @@ import { TEMAS } from '@/lib/blog/temas'
 import { BLOG_CSS } from '@/lib/blog/estilos'
 
 export const metadata: Metadata = {
-  title: 'Blog — Saúde & Emagrecimento | Dra. Isabel Aragão',
+  title: 'Blog: Saúde & Emagrecimento | Dra. Isabel Aragão',
   description: 'Artigos sobre emagrecimento, obesidade, bioimpedância e saúde metabólica pela Dra. Isabel Aragão (CRM-SC 26139), médica de emagrecimento em São José/SC.',
   alternates: { canonical: 'https://isabelaragao.com.br/blog' },
 }
@@ -36,7 +36,7 @@ export default function BlogIndex() {
         <div className="bl-hero">
           <div className="bl-hero-ey">Blog · Saúde & Emagrecimento</div>
           <h1>Informação de verdade sobre emagrecimento</h1>
-          <p className="bl-hero-sub">Artigos escritos pela Dra. Isabel Aragão (CRM-SC 26139) sobre obesidade, metabolismo e tratamento — sem promessas, sem atalhos.</p>
+          <p className="bl-hero-sub">Artigos escritos pela Dra. Isabel Aragão (CRM-SC 26139) sobre obesidade, metabolismo e tratamento, sem promessas, sem atalhos.</p>
         </div>
 
         <div className="bl-wrap">

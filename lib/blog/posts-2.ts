@@ -141,7 +141,7 @@ export const POSTS_2: Post[] = [
   {
     slug: 'compulsao-alimentar-noite',
     num: 37,
-    title: 'Compulsão Alimentar: Por Que Acontece, Por Que Piora à Noite e Como o Tratamento Médico Ajuda',
+    title: 'Compulsão Alimentar à Noite: Por Que Acontece e Como Tratar',
     shortTitle: 'Compulsão Alimentar à Noite',
     intro: 'O dia foi controlado. Aí chega a noite e parece que outra pessoa assume o comando na frente da geladeira. Se isso soa familiar, saiba: quase nunca é falta de controle. Tem causa, tem padrão e tem tratamento.',
     category: 'Saúde',
@@ -210,7 +210,7 @@ export const POSTS_2: Post[] = [
   {
     slug: 'como-ler-resultado-bioimpedancia',
     num: 38,
-    title: 'Como Ler o Resultado da Bioimpedância: Gordura, Músculo e Água Explicados',
+    title: 'Como Ler o Resultado da Bioimpedância: O Que Significa Cada Número',
     shortTitle: 'Como Ler a Bioimpedância',
     intro: 'Você fez a bioimpedância, recebeu uma folha cheia de números e percentuais, e não sabe por onde começar. Este guia explica cada linha do laudo, quais números realmente importam e como acompanhar sua evolução do jeito certo.',
     category: 'Saúde',
@@ -446,7 +446,7 @@ export const POSTS_2: Post[] = [
   {
     slug: 'canetas-emagrecedoras-registro-anvisa',
     num: 42,
-    title: 'Canetas Emagrecedoras: Quais Têm Registro na Anvisa e Como Reconhecer Produto Irregular',
+    title: 'Canetas Emagrecedoras com Registro na Anvisa: Quais São e Como Reconhecer as Irregulares',
     shortTitle: 'Canetas Emagrecedoras com Registro na Anvisa',
     intro: 'Mounjaro, Ozempic, Wegovy, Saxenda e os genéricos da semaglutida têm registro. Tirzepatida e retatrutida de site não têm. Como diferenciar, o que a Anvisa apreendeu e como comprar com segurança.',
     category: 'Medicamentos',
@@ -515,7 +515,7 @@ export const POSTS_2: Post[] = [
   {
     slug: 'retatrutida-o-que-e-quando-chega',
     num: 43,
-    title: 'Retatrutida: O Que É, Por Que Ainda Não Existe no Brasil e O Que Fazer Enquanto Espera',
+    title: 'Retatrutida: O Que É e Quando Chega ao Brasil',
     shortTitle: 'Retatrutida: O Que É e Quando Chega',
     intro: 'A retatrutida é a próxima molécula da Eli Lilly, ainda em fase 3 de estudos, sem aprovação em nenhum país. O que os estudos mostram, o alerta da Anvisa e por que comprar pela internet é risco.',
     category: 'Medicamentos',
@@ -842,7 +842,7 @@ export const POSTS_2: Post[] = [
   {
     slug: 'remedio-para-emagrecer-em-comprimido-orforglipron-semaglutida-oral',
     num: 48,
-    title: 'Remédio para Emagrecer em Comprimido: Orforglipron e Semaglutida Oral, Quando Chegam ao Brasil',
+    title: 'Remédio para Emagrecer em Comprimido: Quando Chega ao Brasil',
     shortTitle: 'Remédio para Emagrecer em Comprimido',
     intro: 'O orforglipron, primeiro GLP-1 em comprimido, foi aprovado nos EUA em 2026. O Rybelsus (semaglutida oral) já existe para diabetes. O que esperar de eficácia, efeitos colaterais, preço e prazo no Brasil.',
     category: 'Medicamentos',

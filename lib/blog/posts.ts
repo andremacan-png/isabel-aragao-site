@@ -13,7 +13,7 @@ export type Post = {
   readTime: string
   date: string
   metaDesc: string
-  // HTML content — split on <!--CTA--> to inject mid-article CTA block
+  // HTML content, split on <!--CTA--> to inject mid-article CTA block
   content: string
   related: string[]
   faq?: { q: string; a: string }[]
@@ -23,7 +23,7 @@ export const POSTS: Post[] = [
   {
     slug: 'medica-emagrecimento-sao-jose',
     num: 1,
-    title: 'Médica de Emagrecimento em São José/SC — Como Funciona o Tratamento',
+    title: 'Médica de Emagrecimento em São José/SC: Como Funciona o Tratamento',
     shortTitle: 'Médica de Emagrecimento em São José/SC',
     intro: 'Se você mora na Grande Florianópolis e busca tratamento médico para emagrecer, entender como funciona esse cuidado é o primeiro passo para uma escolha segura e eficiente.',
     category: 'Tratamento',
@@ -42,25 +42,25 @@ export const POSTS: Post[] = [
     content: `
 <div class="resposta"><strong>Resposta rápida:</strong> em São José/SC, a <strong>Dra. Isabel Aragão (CRM-SC 26139)</strong> atende emagrecimento no Kennedy Towers, bairro Campinas, de segunda a sexta. A primeira consulta dura 90 minutos e inclui bioimpedância e um plano individual; quando indicado, o tratamento usa <a href="/blog/aplicacao-tirzepatida-sao-jose">medicamentos injetáveis com acompanhamento</a>. Agende pelo WhatsApp <a href="https://wa.me/5548991593468">(48) 99159-3468</a>.</div>
 <p>Se você mora em São José ou na Grande Florianópolis e está buscando tratamento médico para emagrecer, entender como funciona esse tipo de cuidado é o primeiro passo para fazer uma escolha segura e eficiente.</p>
-<p>A medicina do emagrecimento é uma área que se consolidou nas últimas décadas à medida que ficou claro que a obesidade é uma doença crônica com causas complexas — e que exige uma abordagem médica, não apenas de força de vontade ou dieta.</p>
+<p>A medicina do emagrecimento é uma área que se consolidou nas últimas décadas à medida que ficou claro que a obesidade é uma doença crônica com causas complexas, e que exige uma abordagem médica, não apenas de força de vontade ou dieta.</p>
 <h2>O que faz uma médica de emagrecimento</h2>
-<p>Diferente de um plano de dieta genérico, o atendimento médico começa com uma investigação. A ideia é entender por que aquela pessoa específica está com dificuldade de perder peso — e não apenas prescrever um protocolo igual para todo mundo.</p>
+<p>Diferente de um plano de dieta genérico, o atendimento médico começa com uma investigação. A ideia é entender por que aquela pessoa específica está com dificuldade de perder peso, e não apenas prescrever um protocolo igual para todo mundo.</p>
 <p>Na prática, isso envolve:</p>
 <ul>
-  <li><strong>Avaliação da composição corporal por bioimpedância</strong> — análise precisa de gordura, músculo, hidratação e metabolismo de repouso</li>
-  <li><strong>Histórico de tentativas anteriores</strong> — o que funcionou, o que não funcionou e por quê</li>
-  <li><strong>Avaliação de condições associadas</strong> — hipertensão, diabetes, apneia do sono, síndrome dos ovários policísticos</li>
-  <li><strong>Fatores comportamentais e emocionais</strong> — padrão de sono, nível de estresse, relação com a alimentação</li>
+  <li><strong>Avaliação da composição corporal por bioimpedância</strong>, análise precisa de gordura, músculo, hidratação e metabolismo de repouso</li>
+  <li><strong>Histórico de tentativas anteriores</strong>, o que funcionou, o que não funcionou e por quê</li>
+  <li><strong>Avaliação de condições associadas</strong>, hipertensão, diabetes, apneia do sono, síndrome dos ovários policísticos</li>
+  <li><strong>Fatores comportamentais e emocionais</strong>, padrão de sono, nível de estresse, relação com a alimentação</li>
 </ul>
 <h2>Como funciona o tratamento na prática</h2>
-<p>Após a avaliação inicial, é construído um plano individualizado. O acompanhamento é feito em consultas regulares, onde o plano é ajustado conforme o progresso — porque o metabolismo muda ao longo do tratamento e a estratégia precisa evoluir junto.</p>
+<p>Após a avaliação inicial, é construído um plano individualizado. O acompanhamento é feito em consultas regulares, onde o plano é ajustado conforme o progresso, porque o metabolismo muda ao longo do tratamento e a estratégia precisa evoluir junto.</p>
 <p>É um processo, não uma solução rápida. Nos primeiros dois a três meses, o foco é entender a resposta do organismo e ajustar o plano. Resultados consistentes aparecem nesse período, mas é na marca dos seis a doze meses que o impacto na saúde se consolida.</p>
 <!--CTA-->
 <h2>Por que o atendimento presencial faz diferença</h2>
-<p>O atendimento presencial permite uma avaliação muito mais completa. A bioimpedância, por exemplo, exige presença física e equipamento calibrado. Além disso, a relação médico-paciente se aprofunda quando há contato direto — fundamental em um tratamento que envolve aspectos emocionais e comportamentais.</p>
+<p>O atendimento presencial permite uma avaliação muito mais completa. A bioimpedância, por exemplo, exige presença física e equipamento calibrado. Além disso, a relação médico-paciente se aprofunda quando há contato direto, fundamental em um tratamento que envolve aspectos emocionais e comportamentais.</p>
 <p>Para quem está em São José ou na Grande Florianópolis, a Clínica da Dra. Isabel Aragão (CRM-SC 26139) oferece atendimento presencial com equipe completa, incluindo a Enf. Maria Fernanda Loccioni.</p>
 <h2>O que esperar nos primeiros meses</h2>
-<p>O objetivo não é só a balança. É melhorar a composição corporal — perder gordura enquanto preserva músculo —, regularizar os indicadores metabólicos e criar uma base que sustente o resultado a longo prazo. Com acompanhamento médico adequado, o resultado que vem é o resultado que fica.</p>
+<p>O objetivo não é só a balança. É melhorar a composição corporal, perder gordura enquanto preserva músculo , regularizar os indicadores metabólicos e criar uma base que sustente o resultado a longo prazo. Com acompanhamento médico adequado, o resultado que vem é o resultado que fica.</p>
 <h2>Onde fica a clínica em São José</h2>
 <p>A clínica da Dra. Isabel Aragão fica no <strong>Kennedy Towers, Av. Mal. Castelo Branco, 65, Sala 1102 B, bairro Campinas, São José/SC</strong> (CEP 88101-020), vizinho ao Kobrasol. Atendimento de <strong>segunda a sexta, das 8h às 18h</strong>, com hora marcada. Agendamento pelo WhatsApp <a href="https://wa.me/5548991593468">(48) 99159-3468</a>. Veja a localização no <a href="https://maps.google.com/?cid=12061819971878830027" rel="noopener">Google Maps</a>.</p>
 <p>Recebemos pacientes de todos os bairros de São José (Campinas, Kobrasol, Barreiros, Forquilhinhas, Fazenda Santo Antônio, Praia Comprida, Bela Vista, Roçado, Areias, Serraria) e das cidades vizinhas: <a href="/blog/medica-emagrecimento-florianopolis">Florianópolis</a>, <a href="/blog/medica-emagrecimento-palhoca">Palhoça</a> e <a href="/blog/medica-emagrecimento-biguacu">Biguaçu</a>. Quem não pode vir presencialmente pode fazer o acompanhamento online; a bioimpedância, por exigir o aparelho, é sempre presencial.</p>
@@ -69,9 +69,9 @@ export const POSTS: Post[] = [
   {
     slug: 'obesidade-e-uma-doenca',
     num: 2,
-    title: 'Obesidade é uma Doença — O Que Isso Muda no Tratamento para Emagrecer',
+    title: 'Obesidade É Doença? O Que Isso Muda no Tratamento',
     shortTitle: 'Obesidade é uma Doença',
-    intro: 'Desde 1997, a OMS classifica a obesidade como doença crônica. Mas o que isso realmente muda na forma de tratar? A resposta transforma completamente a abordagem — e o resultado.',
+    intro: 'Desde 1997, a OMS classifica a obesidade como doença crônica. Mas o que isso realmente muda na forma de tratar? A resposta transforma completamente a abordagem, e o resultado.',
     category: 'Ciência',
     readTime: '5 min',
     date: 'Julho 2026',
@@ -85,22 +85,22 @@ export const POSTS: Post[] = [
     ],
     content: `
 <div class="resposta"><strong>Resposta rápida:</strong> a obesidade é reconhecida como doença crônica pela Organização Mundial da Saúde desde 1997, com causas genéticas, hormonais e ambientais. Isso muda o tratamento: em vez de "mais força de vontade", o caminho é investigar a causa (hormônios, sono, resistência à insulina) e tratar com acompanhamento, como se faz com hipertensão ou diabetes. <a href="/blog/tema/por-que-o-peso-sobe">Veja o guia completo sobre por que o peso sobe</a>.</div>
-<p>A Organização Mundial da Saúde classifica a obesidade como doença crônica desde 1997. Mas essa definição ainda não chegou ao entendimento popular — e isso tem consequências sérias na forma como as pessoas buscam (ou não buscam) tratamento.</p>
-<p>Quando tratamos obesidade como "falta de disciplina", a resposta óbvia é "se esforce mais". Quando entendemos que é uma doença com causas biológicas, genéticas e ambientais, a resposta muda completamente — e os resultados também.</p>
+<p>A Organização Mundial da Saúde classifica a obesidade como doença crônica desde 1997. Mas essa definição ainda não chegou ao entendimento popular, e isso tem consequências sérias na forma como as pessoas buscam (ou não buscam) tratamento.</p>
+<p>Quando tratamos obesidade como "falta de disciplina", a resposta óbvia é "se esforce mais". Quando entendemos que é uma doença com causas biológicas, genéticas e ambientais, a resposta muda completamente, e os resultados também.</p>
 <h2>O que a ciência diz sobre as causas do excesso de peso</h2>
 <p>O peso corporal é regulado por sistemas complexos que envolvem hormônios, genética, microbioma intestinal, sono, estresse e muito mais. Alguns exemplos concretos:</p>
 <ul>
   <li><strong>Genética:</strong> estudos com gêmeos indicam que entre 40% e 70% da variação no peso corporal tem componente genético</li>
-  <li><strong>Hormônios da fome:</strong> a grelina (hormônio que dá fome) e a leptina (que dá saciedade) funcionam de forma diferente em pessoas com obesidade — o cérebro literalmente não recebe o sinal de "estou satisfeita"</li>
-  <li><strong>Set point metabólico:</strong> o organismo tem um "ponto de ajuste" de peso que defende ativamente — quando você emagrece, o metabolismo desacelera e a fome aumenta para tentar recuperar</li>
+  <li><strong>Hormônios da fome:</strong> a grelina (hormônio que dá fome) e a leptina (que dá saciedade) funcionam de forma diferente em pessoas com obesidade, o cérebro literalmente não recebe o sinal de "estou satisfeita"</li>
+  <li><strong>Set point metabólico:</strong> o organismo tem um "ponto de ajuste" de peso que defende ativamente, quando você emagrece, o metabolismo desacelera e a fome aumenta para tentar recuperar</li>
   <li><strong>Microbioma:</strong> a composição da flora intestinal influencia a absorção de calorias e a produção de substâncias que afetam o apetite</li>
 </ul>
-<h2>Por que isso não é desculpa — é biologia</h2>
-<p>Entender que há causas biológicas não significa que não há nada a fazer. Significa que a abordagem precisa ser adequada à causa. Tratar uma infecção com "força de vontade" não funciona — é preciso antibiótico. Da mesma forma, tratar obesidade apenas com dieta restritiva ignora os mecanismos que a mantêm.</p>
+<h2>Por que isso não é desculpa, é biologia</h2>
+<p>Entender que há causas biológicas não significa que não há nada a fazer. Significa que a abordagem precisa ser adequada à causa. Tratar uma infecção com "força de vontade" não funciona, é preciso antibiótico. Da mesma forma, tratar obesidade apenas com dieta restritiva ignora os mecanismos que a mantêm.</p>
 <!--CTA-->
 <h2>O que muda quando a obesidade é tratada como doença</h2>
-<p>Quando a abordagem é médica, a investigação começa pelas causas. Há resistência à insulina? Alteração tireoidiana? Privação de sono crônica? Cada um desses fatores pede uma estratégia diferente — e uma dieta genérica não vai resolver nenhum deles de forma eficiente.</p>
-<p>Além disso, o acompanhamento médico permite ajustar o tratamento conforme o organismo responde. O metabolismo não é estático — e o plano de tratamento também não pode ser.</p>
+<p>Quando a abordagem é médica, a investigação começa pelas causas. Há resistência à insulina? Alteração tireoidiana? Privação de sono crônica? Cada um desses fatores pede uma estratégia diferente, e uma dieta genérica não vai resolver nenhum deles de forma eficiente.</p>
+<p>Além disso, o acompanhamento médico permite ajustar o tratamento conforme o organismo responde. O metabolismo não é estático, e o plano de tratamento também não pode ser.</p>
 <h2>Da culpa para o cuidado</h2>
 <p>Talvez a mudança mais importante que vem de entender a obesidade como doença seja essa: substituir a culpa pelo cuidado. Você não falhou porque não tem força de vontade. Você estava enfrentando uma condição complexa sem o suporte adequado. Com o tratamento certo, o resultado é diferente.</p>`,
   },
@@ -109,7 +109,7 @@ export const POSTS: Post[] = [
     num: 3,
     title: 'Bioimpedância: O Que É, Para Que Serve e Como Interpretar o Resultado',
     shortTitle: 'Bioimpedância: O Que É e Como Interpretar',
-    intro: 'A balança mostra um número. A bioimpedância mostra o que está por trás desse número — quanto é gordura, quanto é músculo e o que isso significa para a sua saúde.',
+    intro: 'A balança mostra um número. A bioimpedância mostra o que está por trás desse número, quanto é gordura, quanto é músculo e o que isso significa para a sua saúde.',
     category: 'Exames',
     readTime: '5 min',
     date: 'Julho 2026',
@@ -123,34 +123,34 @@ export const POSTS: Post[] = [
     ],
     content: `
 <div class="resposta"><strong>Resposta rápida:</strong> a bioimpedância é um exame rápido e indolor que estima a composição do corpo: gordura, massa muscular, água, gordura visceral e taxa metabólica basal. Ela mostra o que a balança esconde, por exemplo se o peso perdido foi gordura ou músculo. Na clínica é feita na própria consulta e repetida a cada 30 a 60 dias. <a href="/blog/como-ler-resultado-bioimpedancia">Aprenda a ler o resultado</a>.</div>
-<p>A balança é um instrumento limitado. Ela mostra um número total, mas não revela o que compõe esse peso. Você pode estar perdendo músculo e ganhando gordura e a balança mostrar o mesmo valor — ou até menos. A bioimpedância resolve esse problema.</p>
+<p>A balança é um instrumento limitado. Ela mostra um número total, mas não revela o que compõe esse peso. Você pode estar perdendo músculo e ganhando gordura e a balança mostrar o mesmo valor, ou até menos. A bioimpedância resolve esse problema.</p>
 <p>É um exame simples, rápido e indolor que analisa a composição corporal com muito mais precisão do que qualquer balança convencional.</p>
 <h2>Como funciona a bioimpedância</h2>
-<p>O exame funciona através da passagem de uma corrente elétrica de baixíssima intensidade pelo corpo — completamente imperceptível. A velocidade com que essa corrente passa varia conforme o tipo de tecido: gordura é má condutora (a corrente passa devagar), músculo e água são bons condutores (a corrente passa rápido). A partir dessa diferença, o equipamento calcula a composição do seu corpo.</p>
+<p>O exame funciona através da passagem de uma corrente elétrica de baixíssima intensidade pelo corpo, completamente imperceptível. A velocidade com que essa corrente passa varia conforme o tipo de tecido: gordura é má condutora (a corrente passa devagar), músculo e água são bons condutores (a corrente passa rápido). A partir dessa diferença, o equipamento calcula a composição do seu corpo.</p>
 <h2>O que a bioimpedância mede</h2>
 <ul>
-  <li><strong>Massa de gordura (kg e %):</strong> quanto do seu peso é tecido adiposo — o número mais importante do relatório</li>
-  <li><strong>Massa muscular / massa magra:</strong> peso dos músculos, ossos e órgãos — o que você quer preservar ao emagrecer</li>
+  <li><strong>Massa de gordura (kg e %):</strong> quanto do seu peso é tecido adiposo, o número mais importante do relatório</li>
+  <li><strong>Massa muscular / massa magra:</strong> peso dos músculos, ossos e órgãos, o que você quer preservar ao emagrecer</li>
   <li><strong>Gordura visceral:</strong> gordura que envolve os órgãos internos, associada a risco cardiovascular e metabólico</li>
-  <li><strong>Taxa metabólica basal (TMB):</strong> quantas calorias seu corpo gasta em repouso — fundamental para planejar o deficit calórico certo</li>
-  <li><strong>Hidratação:</strong> percentual de água corporal — baixa hidratação pode inflar o peso e mascarar o progresso real</li>
+  <li><strong>Taxa metabólica basal (TMB):</strong> quantas calorias seu corpo gasta em repouso, fundamental para planejar o deficit calórico certo</li>
+  <li><strong>Hidratação:</strong> percentual de água corporal, baixa hidratação pode inflar o peso e mascarar o progresso real</li>
   <li><strong>Idade metabólica:</strong> estimativa da "idade" do seu metabolismo comparada à média populacional</li>
 </ul>
 <!--CTA-->
 <h2>Como interpretar o resultado</h2>
-<p>Os parâmetros de referência variam por sexo, idade e biotipo. O laudo traz faixas de classificação, mas o mais importante não é um único exame — é a evolução ao longo do tempo. Um bom resultado de bioimpedância é aquele que mostra redução de gordura com manutenção (ou aumento) de massa muscular.</p>
+<p>Os parâmetros de referência variam por sexo, idade e biotipo. O laudo traz faixas de classificação, mas o mais importante não é um único exame, é a evolução ao longo do tempo. Um bom resultado de bioimpedância é aquele que mostra redução de gordura com manutenção (ou aumento) de massa muscular.</p>
 <p>A gordura visceral merece atenção especial: valores elevados estão associados a resistência à insulina, inflamação e risco cardiovascular, independentemente do peso total.</p>
 <h2>Como se preparar para o exame</h2>
 <p>Para um resultado preciso: evite exercício físico intenso nas 12 horas anteriores; mantenha hidratação normal (não exagere na água); evite álcool no dia anterior; realize o exame sempre no mesmo horário do dia; mulheres devem evitar o período menstrual (retenção de líquidos altera os valores). A Dra. Isabel orienta sobre a preparação ideal na consulta inicial.</p>
 <h2>Com que frequência fazer</h2>
-<p>Durante o tratamento, a bioimpedância é realizada a cada 30 a 60 dias — prazo suficiente para que mudanças reais sejam detectadas. É ela que guia os ajustes no plano de tratamento.</p>`,
+<p>Durante o tratamento, a bioimpedância é realizada a cada 30 a 60 dias, prazo suficiente para que mudanças reais sejam detectadas. É ela que guia os ajustes no plano de tratamento.</p>`,
   },
   {
     slug: 'endocrinologista-nutrologo-medico-emagrecimento',
     num: 4,
-    title: 'Endocrinologista, Nutrólogo ou Médico do Emagrecimento — Qual a Diferença?',
+    title: 'Endocrinologista, Nutrólogo ou Médico do Emagrecimento: Qual Procurar?',
     shortTitle: 'Endocrinologista, Nutrólogo ou Médico do Emagrecimento?',
-    intro: 'Você quer tratar o peso com acompanhamento médico, mas não sabe qual especialidade procurar. A confusão é comum — e entender as diferenças ajuda a fazer a escolha certa para o seu caso.',
+    intro: 'Você quer tratar o peso com acompanhamento médico, mas não sabe qual especialidade procurar. A confusão é comum, e entender as diferenças ajuda a fazer a escolha certa para o seu caso.',
     category: 'Especialidades',
     readTime: '5 min',
     date: 'Julho 2026',
@@ -164,16 +164,16 @@ export const POSTS: Post[] = [
     ],
     content: `
 <div class="resposta"><strong>Resposta rápida:</strong> o endocrinologista cuida de glândulas e hormônios (tireoide, diabetes, SOP); o nutrólogo é o médico da nutrição clínica; e a médica de emagrecimento é quem investiga as causas do excesso de peso, mede a composição corporal e acompanha o tratamento de perto. Para quem quer tratar a obesidade como um todo, o terceiro perfil é o mais completo, e os outros entram quando há uma condição específica.</div>
-<p>Quando a decisão de buscar acompanhamento médico para emagrecer finalmente é tomada, a próxima dúvida quase sempre é: qual médico procurar? Endocrinologista? Nutrólogo? Clínico com foco em obesidade? A diferença importa — e entendê-la evita frustração.</p>
+<p>Quando a decisão de buscar acompanhamento médico para emagrecer finalmente é tomada, a próxima dúvida quase sempre é: qual médico procurar? Endocrinologista? Nutrólogo? Clínico com foco em obesidade? A diferença importa, e entendê-la evita frustração.</p>
 <h2>Endocrinologista</h2>
-<p>O endocrinologista é especialista em glândulas e hormônios: tireoide, suprarrenais, pâncreas, hipófise. É o médico ideal quando há uma condição hormonal que precisa ser investigada ou tratada — hipotireoidismo, síndrome dos ovários policísticos, diabetes mellitus, síndrome de Cushing.</p>
-<p>Muitas pessoas com sobrepeso buscam o endocrinologista esperando encontrar uma causa hormonal para o peso. Em alguns casos, ela existe — e o endocrinologista é quem vai identificar e tratar. Mas a maioria dos casos de obesidade não tem uma causa endócrina isolada. Nesse cenário, o endocrinologista pode ser uma peça do tratamento, mas não necessariamente o centro.</p>
+<p>O endocrinologista é especialista em glândulas e hormônios: tireoide, suprarrenais, pâncreas, hipófise. É o médico ideal quando há uma condição hormonal que precisa ser investigada ou tratada, hipotireoidismo, síndrome dos ovários policísticos, diabetes mellitus, síndrome de Cushing.</p>
+<p>Muitas pessoas com sobrepeso buscam o endocrinologista esperando encontrar uma causa hormonal para o peso. Em alguns casos, ela existe, e o endocrinologista é quem vai identificar e tratar. Mas a maioria dos casos de obesidade não tem uma causa endócrina isolada. Nesse cenário, o endocrinologista pode ser uma peça do tratamento, mas não necessariamente o centro.</p>
 <h2>Nutrólogo</h2>
-<p>O nutrólogo é médico especializado em nutrição clínica — na forma como os alimentos afetam o organismo. Trata deficiências nutricionais, transtornos alimentares, necessidades nutricionais especiais (idosos, atletas, pacientes com doenças crônicas) e pode acompanhar o emagrecimento com foco na parte alimentar do tratamento.</p>
+<p>O nutrólogo é médico especializado em nutrição clínica, na forma como os alimentos afetam o organismo. Trata deficiências nutricionais, transtornos alimentares, necessidades nutricionais especiais (idosos, atletas, pacientes com doenças crônicas) e pode acompanhar o emagrecimento com foco na parte alimentar do tratamento.</p>
 <p>Importante: nutrólogo é médico (tem CRM); nutricionista é profissional de saúde com formação específica (tem CRN). São profissões distintas e complementares.</p>
 <!--CTA-->
 <h2>Médico com foco em emagrecimento e obesidade</h2>
-<p>Não existe uma especialidade médica chamada "medicina do emagrecimento" reconhecida pelo CFM como especialidade formal. O que existe são médicos de diferentes formações — clínica médica, endocrinologia, nutrologia — que desenvolveram expertise específica no tratamento da obesidade.</p>
+<p>Não existe uma especialidade médica chamada "medicina do emagrecimento" reconhecida pelo CFM como especialidade formal. O que existe são médicos de diferentes formações, clínica médica, endocrinologia, nutrologia, que desenvolveram expertise específica no tratamento da obesidade.</p>
 <p>Esse é o perfil mais completo para quem busca tratamento de emagrecimento: um médico que avalia a composição corporal, investiga as causas do excesso de peso (hormonais, metabólicas, comportamentais), monta um plano individualizado e acompanha a evolução ao longo do tempo.</p>
 <h2>Qual escolher para o meu caso?</h2>
 <ul>
@@ -182,14 +182,14 @@ export const POSTS: Post[] = [
   <li>Se você quer tratamento completo de emagrecimento com acompanhamento próximo → <strong>médico com foco em obesidade e emagrecimento</strong></li>
   <li>Muitas vezes, a abordagem mais eficiente combina mais de um profissional em equipe</li>
 </ul>
-<p>A Dra. Isabel Aragão (CRM-SC 26139) atua com foco em emagrecimento e obesidade, com avaliação completa que inclui bioimpedância e análise individualizada. O objetivo é entender por que cada paciente está com dificuldade de emagrecer — e não aplicar um protocolo genérico.</p>`,
+<p>A Dra. Isabel Aragão (CRM-SC 26139) atua com foco em emagrecimento e obesidade, com avaliação completa que inclui bioimpedância e análise individualizada. O objetivo é entender por que cada paciente está com dificuldade de emagrecer, e não aplicar um protocolo genérico.</p>`,
   },
   {
     slug: 'por-que-dieta-sozinha-falha',
     num: 5,
-    title: 'Por Que a Dieta Sozinha Quase Sempre Falha — O Que a Ciência Explica',
+    title: 'Por Que a Dieta Sozinha Quase Sempre Falha: O Que a Ciência Explica',
     shortTitle: 'Por Que a Dieta Sozinha Quase Sempre Falha',
-    intro: 'Você já fez dieta, perdeu peso e recuperou depois? Isso acontece com a maioria das pessoas — e a ciência explica exatamente por quê. A resposta não tem nada a ver com força de vontade.',
+    intro: 'Você já fez dieta, perdeu peso e recuperou depois? Isso acontece com a maioria das pessoas, e a ciência explica exatamente por quê. A resposta não tem nada a ver com força de vontade.',
     category: 'Ciência',
     readTime: '5 min',
     date: 'Julho 2026',
@@ -203,38 +203,38 @@ export const POSTS: Post[] = [
     ],
     content: `
 <div class="resposta"><strong>Resposta rápida:</strong> entre 80% e 95% das pessoas que emagrecem só com dieta recuperam o peso em até cinco anos. Não é falta de disciplina: ao restringir calorias, o corpo reduz o metabolismo, aumenta a grelina (fome) e diminui a leptina (saciedade), defendendo o peso anterior. O tratamento médico atua nesses mecanismos, preserva o músculo e ajusta o plano ao longo do tempo.</div>
-<p>Pesquisas indicam que entre 80% e 95% das pessoas que emagrecem com dieta recuperam o peso em cinco anos. Esse número assustador não é resultado de preguiça ou falta de disciplina. É resultado de como o corpo humano funciona — e de como a dieta restritiva interage com essa biologia.</p>
+<p>Pesquisas indicam que entre 80% e 95% das pessoas que emagrecem com dieta recuperam o peso em cinco anos. Esse número assustador não é resultado de preguiça ou falta de disciplina. É resultado de como o corpo humano funciona, e de como a dieta restritiva interage com essa biologia.</p>
 <h2>O que acontece no corpo quando você faz dieta</h2>
-<p>Quando você reduz drasticamente as calorias, o seu organismo interpreta isso como escassez de alimento — uma ameaça à sobrevivência. A resposta é imediata e automática:</p>
+<p>Quando você reduz drasticamente as calorias, o seu organismo interpreta isso como escassez de alimento, uma ameaça à sobrevivência. A resposta é imediata e automática:</p>
 <ul>
   <li><strong>Metabolismo basal cai:</strong> o corpo passa a gastar menos energia em repouso para "economizar combustível"</li>
-  <li><strong>Grelina sobe:</strong> o hormônio da fome aumenta — literalmente sentindo mais fome do que antes da dieta</li>
-  <li><strong>Leptina cai:</strong> o hormônio da saciedade diminui — demorando mais para se sentir satisfeita</li>
+  <li><strong>Grelina sobe:</strong> o hormônio da fome aumenta, literalmente sentindo mais fome do que antes da dieta</li>
+  <li><strong>Leptina cai:</strong> o hormônio da saciedade diminui, demorando mais para se sentir satisfeita</li>
   <li><strong>Massa muscular diminui:</strong> em dietas muito restritivas, o corpo usa músculo como combustível além da gordura</li>
 </ul>
-<p>Esse conjunto de respostas é chamado de <strong>adaptação metabólica</strong> — e ele persiste por muito tempo após o fim da dieta. É por isso que quem faz dieta tende a recuperar mais rápido do que perdeu.</p>
+<p>Esse conjunto de respostas é chamado de <strong>adaptação metabólica</strong>, e ele persiste por muito tempo após o fim da dieta. É por isso que quem faz dieta tende a recuperar mais rápido do que perdeu.</p>
 <h2>O set point: o peso que o seu corpo quer ter</h2>
-<p>O organismo possui um "set point" — um peso de referência que ele defende ativamente. Quando você emagrece abaixo desse ponto, o corpo usa todos os mecanismos disponíveis para voltar a ele: aumenta a fome, reduz o metabolismo, diminui a disposição para se mover.</p>
-<p>Dietas sozinhas não reprogramam o set point — elas lutam contra ele. E o corpo quase sempre vence essa batalha.</p>
+<p>O organismo possui um "set point", um peso de referência que ele defende ativamente. Quando você emagrece abaixo desse ponto, o corpo usa todos os mecanismos disponíveis para voltar a ele: aumenta a fome, reduz o metabolismo, diminui a disposição para se mover.</p>
+<p>Dietas sozinhas não reprogramam o set point, elas lutam contra ele. E o corpo quase sempre vence essa batalha.</p>
 <!--CTA-->
 <h2>Por que isso não é desculpa</h2>
 <p>Entender os mecanismos biológicos não significa que não há nada a fazer. Significa que a abordagem precisa ser diferente. O tratamento médico do emagrecimento atua justamente nesses pontos:</p>
 <ul>
-  <li>Estratégias que preservam massa muscular enquanto perdem gordura — reduzindo a queda metabólica</li>
-  <li>Monitoramento da composição corporal por bioimpedância — diferenciando perda de gordura de perda de músculo</li>
+  <li>Estratégias que preservam massa muscular enquanto perdem gordura, reduzindo a queda metabólica</li>
+  <li>Monitoramento da composição corporal por bioimpedância, diferenciando perda de gordura de perda de músculo</li>
   <li>Ajustes regulares no plano conforme o metabolismo responde</li>
   <li>Quando indicado, recursos que atuam diretamente nos mecanismos hormonais da fome e saciedade</li>
 </ul>
 <h2>O que a ciência recomenda</h2>
-<p>Revisões sistemáticas mostram que a combinação de intervenção médica com mudanças de estilo de vida gera resultados significativamente melhores a longo prazo do que dieta isolada. A chave não é mais restrição — é uma estratégia inteligente que trabalha com a biologia, não contra ela.</p>
+<p>Revisões sistemáticas mostram que a combinação de intervenção médica com mudanças de estilo de vida gera resultados significativamente melhores a longo prazo do que dieta isolada. A chave não é mais restrição, é uma estratégia inteligente que trabalha com a biologia, não contra ela.</p>
 <p>Se você já tentou mais de uma vez com dieta sozinha, o problema não foi o esforço. Foi a falta de suporte adequado para o que o seu corpo precisa.</p>`,
   },
   {
     slug: 'como-funciona-acompanhamento-medico-emagrecimento',
     num: 6,
-    title: 'Como Funciona o Acompanhamento Médico para Emagrecer (Do Primeiro ao Último Passo)',
+    title: 'Como Funciona o Acompanhamento Médico para Emagrecer, Passo a Passo',
     shortTitle: 'Como Funciona o Acompanhamento Médico',
-    intro: 'O que acontece depois que você marca a consulta? Como são as revisitas? Quando o plano muda? Entenda todos os passos do acompanhamento médico para emagrecimento — do primeiro ao último.',
+    intro: 'O que acontece depois que você marca a consulta? Como são as revisitas? Quando o plano muda? Entenda todos os passos do acompanhamento médico para emagrecimento, do primeiro ao último.',
     category: 'Tratamento',
     readTime: '5 min',
     date: 'Julho 2026',
@@ -248,11 +248,11 @@ export const POSTS: Post[] = [
     ],
     content: `
 <div class="resposta"><strong>Resposta rápida:</strong> o acompanhamento começa com uma consulta de cerca de 90 minutos, com bioimpedância, histórico completo e revisão dos exames, e segue com revisões mensais ou bimestrais em que o plano é ajustado conforme a resposta do corpo. A fase mais intensa são os primeiros 12 meses: adaptação (1 a 3 meses), consolidação (3 a 6) e manutenção (6 a 12).</div>
-<p>Quando as pessoas pensam em acompanhamento médico para emagrecer, muitas imaginam uma consulta onde o médico passa uma dieta e um remédio — e pronto. Na prática, um tratamento bem feito é muito mais do que isso.</p>
+<p>Quando as pessoas pensam em acompanhamento médico para emagrecer, muitas imaginam uma consulta onde o médico passa uma dieta e um remédio, e pronto. Na prática, um tratamento bem feito é muito mais do que isso.</p>
 <h2>A primeira consulta</h2>
 <p>A primeira consulta dura cerca de 90 minutos. O objetivo é fazer uma avaliação completa e já começar a montar um plano. Isso inclui:</p>
 <ul>
-  <li><strong>Bioimpedância:</strong> composição corporal completa — gordura, músculo, hidratação, taxa metabólica basal</li>
+  <li><strong>Bioimpedância:</strong> composição corporal completa, gordura, músculo, hidratação, taxa metabólica basal</li>
   <li><strong>Anamnese detalhada:</strong> histórico de peso, tentativas anteriores, histórico familiar, uso de medicamentos, padrão de sono e estresse</li>
   <li><strong>Revisão de exames recentes:</strong> se você trouxer exames dos últimos 12 meses, a médica já os inclui na avaliação do dia</li>
   <li><strong>Avaliação de comorbidades:</strong> pressão arterial, condições associadas ao excesso de peso</li>
@@ -262,12 +262,12 @@ export const POSTS: Post[] = [
 <h2>As revisitas mensais ou bimestrais</h2>
 <p>O acompanhamento regular é o coração do tratamento. Em cada revisita:</p>
 <ul>
-  <li>Nova bioimpedância para avaliar a composição corporal — não só o peso</li>
+  <li>Nova bioimpedância para avaliar a composição corporal, não só o peso</li>
   <li>Avaliação dos resultados dos exames periódicos</li>
   <li>Ajuste do plano conforme a resposta do organismo</li>
-  <li>Escuta dos desafios do período — o que funcionou, o que está difícil</li>
+  <li>Escuta dos desafios do período, o que funcionou, o que está difícil</li>
 </ul>
-<p>Esse ajuste regular é o que diferencia o resultado sustentável do resultado temporário. O metabolismo muda ao longo do tratamento — o plano não pode ser estático.</p>
+<p>Esse ajuste regular é o que diferencia o resultado sustentável do resultado temporário. O metabolismo muda ao longo do tratamento, o plano não pode ser estático.</p>
 <h2>O que esperar em cada fase</h2>
 <ul>
   <li><strong>1 a 3 meses:</strong> fase de adaptação. O corpo responde às mudanças; os exames iniciam normalização. A bioimpedância mostra as primeiras mudanças de composição.</li>
@@ -281,7 +281,7 @@ export const POSTS: Post[] = [
     num: 7,
     title: 'GLP-1: O Que São os Medicamentos Injetáveis para Emagrecer e Como Funcionam',
     shortTitle: 'GLP-1: Medicamentos Injetáveis para Emagrecer',
-    intro: 'Você já ouviu falar nos medicamentos injetáveis para emagrecimento que viraram notícia nos últimos anos. Entenda o que são, como funcionam e — o mais importante — quem realmente se beneficia deles.',
+    intro: 'Você já ouviu falar nos medicamentos injetáveis para emagrecimento que viraram notícia nos últimos anos. Entenda o que são, como funcionam e, o mais importante, quem realmente se beneficia deles.',
     category: 'Medicamentos',
     readTime: '6 min',
     date: 'Julho 2026',
@@ -295,17 +295,17 @@ export const POSTS: Post[] = [
     ],
     content: `
 <div class="resposta"><strong>Resposta rápida:</strong> os análogos de GLP-1 (semaglutida, do Ozempic e Wegovy) e o agonista duplo GLP-1 e GIP (tirzepatida, do Mounjaro) são injetáveis semanais que imitam hormônios do intestino: reduzem a fome, aceleram a saciedade e retardam o esvaziamento do estômago. Nos estudos, a perda média fica entre 10% e 15% do peso com semaglutida e é maior com tirzepatida. Exigem receita, dose crescente e acompanhamento. <a href="/blog/tema/tirzepatida-mounjaro">Veja o guia sobre tirzepatida</a>.</div>
-<p>Nos últimos anos, uma classe de medicamentos injetáveis para emagrecimento ganhou grande visibilidade — e gerou tanto entusiasmo quanto confusão. São os análogos de GLP-1, e entender como funcionam é essencial para ter expectativas realistas sobre eles.</p>
+<p>Nos últimos anos, uma classe de medicamentos injetáveis para emagrecimento ganhou grande visibilidade, e gerou tanto entusiasmo quanto confusão. São os análogos de GLP-1, e entender como funcionam é essencial para ter expectativas realistas sobre eles.</p>
 <h2>O que é o GLP-1</h2>
 <p>GLP-1 (Glucagon-Like Peptide 1) é um hormônio produzido naturalmente pelo intestino após a refeição. Ele atua em múltiplos sistemas:</p>
 <ul>
   <li><strong>No pâncreas:</strong> estimula a produção de insulina (reduz o açúcar no sangue) e inibe o glucagon</li>
-  <li><strong>No estômago:</strong> retarda o esvaziamento gástrico — você fica satisfeita por mais tempo após comer</li>
+  <li><strong>No estômago:</strong> retarda o esvaziamento gástrico, você fica satisfeita por mais tempo após comer</li>
   <li><strong>No cérebro:</strong> atua em regiões relacionadas ao apetite, reduzindo a fome e aumentando a sensação de saciedade</li>
 </ul>
-<p>Os medicamentos análogos de GLP-1 são moléculas desenvolvidas para imitar e potencializar esse efeito do hormônio natural — com duração muito maior no organismo.</p>
+<p>Os medicamentos análogos de GLP-1 são moléculas desenvolvidas para imitar e potencializar esse efeito do hormônio natural, com duração muito maior no organismo.</p>
 <h2>Como funcionam na prática</h2>
-<p>Na prática, quem usa esses medicamentos costuma relatar uma redução significativa da fome e uma saciedade que aparece mais rápido nas refeições. A comida ainda tem sabor, mas o interesse em comer diminui. Para muitas pessoas com obesidade — onde os mecanismos de fome e saciedade estão desregulados — esse efeito é transformador.</p>
+<p>Na prática, quem usa esses medicamentos costuma relatar uma redução significativa da fome e uma saciedade que aparece mais rápido nas refeições. A comida ainda tem sabor, mas o interesse em comer diminui. Para muitas pessoas com obesidade, onde os mecanismos de fome e saciedade estão desregulados, esse efeito é transformador.</p>
 <p>Os estudos clínicos mostram redução média de 10% a 15% do peso corporal com uso adequado, associado a mudanças no estilo de vida. Em alguns perfis de pacientes, os resultados são ainda mais expressivos.</p>
 <!--CTA-->
 <h2>Quem pode se beneficiar</h2>
@@ -317,17 +317,17 @@ export const POSTS: Post[] = [
   <li>Ausência de contraindicações específicas (que a avaliação médica identifica)</li>
 </ul>
 <h2>O que eles não fazem</h2>
-<p>Os análogos de GLP-1 não são uma solução isolada. Sem mudanças no estilo de vida — alimentação, atividade física, sono —, os resultados são limitados e pouco duradouros. Além disso, efeitos colaterais gastrointestinais (náusea, vômito, constipação) são comuns especialmente no início, e a dose precisa ser ajustada gradualmente com supervisão médica.</p>
+<p>Os análogos de GLP-1 não são uma solução isolada. Sem mudanças no estilo de vida, alimentação, atividade física, sono , os resultados são limitados e pouco duradouros. Além disso, efeitos colaterais gastrointestinais (náusea, vômito, constipação) são comuns especialmente no início, e a dose precisa ser ajustada gradualmente com supervisão médica.</p>
 <p><strong>Atenção:</strong> a compra desses medicamentos sem prescrição ou sem acompanhamento médico é perigosa. A avaliação prévia é essencial para confirmar a indicação, identificar contraindicações e garantir uso seguro.</p>
 <h2>Faz sentido para o meu caso?</h2>
-<p>Só a avaliação médica responde essa pergunta. Na consulta com a Dra. Isabel Aragão (CRM-SC 26139), é feita uma investigação completa antes de qualquer decisão de tratamento. Quando esse recurso é indicado, faz parte de uma estratégia maior — não é o tratamento em si.</p>`,
+<p>Só a avaliação médica responde essa pergunta. Na consulta com a Dra. Isabel Aragão (CRM-SC 26139), é feita uma investigação completa antes de qualquer decisão de tratamento. Quando esse recurso é indicado, faz parte de uma estratégia maior, não é o tratamento em si.</p>`,
   },
   {
     slug: 'emagrecimento-apos-40-anos',
     num: 8,
     title: 'Emagrecimento Após os 40 Anos: Por Que Fica Mais Difícil e O Que Fazer',
     shortTitle: 'Emagrecimento Após os 40 Anos',
-    intro: 'O que funcionava aos 30 não funciona mais. Se você está acima dos 40 e sente que o corpo mudou as regras do jogo, você está certa — e tem explicação científica para isso.',
+    intro: 'O que funcionava aos 30 não funciona mais. Se você está acima dos 40 e sente que o corpo mudou as regras do jogo, você está certa, e tem explicação científica para isso.',
     category: 'Saúde',
     readTime: '5 min',
     date: 'Julho 2026',
@@ -342,36 +342,36 @@ export const POSTS: Post[] = [
     content: `
 <div class="resposta"><strong>Resposta rápida:</strong> depois dos 40 o corpo perde massa muscular (sarcopenia), os hormônios mudam, a gordura migra para o abdome e a resistência à insulina fica mais comum, então a mesma rotina de antes passa a engordar. O que funciona é preservar músculo (proteína e treino de força), dormir bem, investigar tireoide e insulina e, quando indicado, tratar com medicação sob acompanhamento.</div>
 <p>É muito comum ouvir de pacientes acima dos 40: "Eu como a mesma coisa de antes e engordei. Faço a mesma academia e não emagreço mais." Não é impressão. É biologia.</p>
-<p>A partir dos 40 anos, uma série de mudanças acontece no organismo que torna o emagrecimento genuinamente mais difícil — e que exige uma abordagem diferente da que funcionava antes.</p>
+<p>A partir dos 40 anos, uma série de mudanças acontece no organismo que torna o emagrecimento genuinamente mais difícil, e que exige uma abordagem diferente da que funcionava antes.</p>
 <h2>O que muda no corpo após os 40</h2>
 <ul>
   <li><strong>Sarcopenia:</strong> perda natural de massa muscular que começa por volta dos 35 anos e acelera após os 40. Menos músculo = metabolismo mais lento, pois o músculo é o tecido que mais consome energia</li>
-  <li><strong>Mudanças hormonais:</strong> queda de estrogênio (na perimenopausa/menopausa) e progesterona nas mulheres; queda de testosterona nos homens — todos esses hormônios influenciam a distribuição de gordura e a massa muscular</li>
-  <li><strong>Redistribuição de gordura:</strong> a gordura tende a se acumular mais na região abdominal — a mais preocupante do ponto de vista de saúde cardiovascular e metabólica</li>
+  <li><strong>Mudanças hormonais:</strong> queda de estrogênio (na perimenopausa/menopausa) e progesterona nas mulheres; queda de testosterona nos homens, todos esses hormônios influenciam a distribuição de gordura e a massa muscular</li>
+  <li><strong>Redistribuição de gordura:</strong> a gordura tende a se acumular mais na região abdominal, a mais preocupante do ponto de vista de saúde cardiovascular e metabólica</li>
   <li><strong>Resistência à insulina:</strong> mais comum após os 40, torna mais difícil usar a glicose como energia e facilita o acúmulo de gordura</li>
   <li><strong>Piora do sono:</strong> sono mais fragmentado é comum nessa faixa etária, e sono ruim aumenta a grelina (fome) e reduz a leptina (saciedade)</li>
 </ul>
 <h2>Por que as estratégias antigas não funcionam mais</h2>
-<p>Dietas muito restritivas aceleradas, típicas de quem quer perder peso rápido, são especialmente prejudiciais após os 40. Com menos músculo para preservar e metabolismo mais lento, o corpo perde músculo com muito mais facilidade — piorando ainda mais o metabolismo e criando um ciclo difícil de reverter.</p>
+<p>Dietas muito restritivas aceleradas, típicas de quem quer perder peso rápido, são especialmente prejudiciais após os 40. Com menos músculo para preservar e metabolismo mais lento, o corpo perde músculo com muito mais facilidade, piorando ainda mais o metabolismo e criando um ciclo difícil de reverter.</p>
 <!--CTA-->
 <h2>O que funciona após os 40</h2>
 <p>A abordagem precisa mudar. Os pilares de um tratamento eficiente nessa faixa etária:</p>
 <ul>
-  <li><strong>Preservar massa muscular:</strong> não só a quantidade de gordura que perde, mas a composição — a bioimpedância acompanha isso</li>
+  <li><strong>Preservar massa muscular:</strong> não só a quantidade de gordura que perde, mas a composição, a bioimpedância acompanha isso</li>
   <li><strong>Avaliação clínica completa:</strong> identificar condições que podem estar dificultando o processo, como hipotireoidismo ou resistência à insulina</li>
   <li><strong>Proteína adequada:</strong> ingestão de proteína é ainda mais importante após os 40 para preservar músculo</li>
   <li><strong>Treinamento de força:</strong> é o principal estímulo para manutenção e recuperação de massa muscular</li>
   <li><strong>Qualidade do sono:</strong> sono adequado tem impacto direto nos hormônios do apetite</li>
 </ul>
 <h2>A avaliação médica importa mais aqui</h2>
-<p>Após os 40, a avaliação médica completa é ainda mais importante antes de começar um tratamento. Hipotireoidismo, resistência à insulina, deficiências de vitaminas e minerais — condições comuns nessa faixa etária — interferem diretamente no peso e precisam ser diagnosticadas e tratadas. A Dra. Isabel Aragão (CRM-SC 26139) faz essa avaliação na primeira consulta.</p>`,
+<p>Após os 40, a avaliação médica completa é ainda mais importante antes de começar um tratamento. Hipotireoidismo, resistência à insulina, deficiências de vitaminas e minerais, condições comuns nessa faixa etária, interferem diretamente no peso e precisam ser diagnosticadas e tratadas. A Dra. Isabel Aragão (CRM-SC 26139) faz essa avaliação na primeira consulta.</p>`,
   },
   {
     slug: 'hormonios-ganho-de-peso',
     num: 9,
-    title: 'O Papel dos Hormônios no Ganho de Peso — Insulina, Leptina e Cortisol Explicados',
+    title: 'Hormônios e Ganho de Peso: Insulina, Leptina e Cortisol Explicados',
     shortTitle: 'O Papel dos Hormônios no Ganho de Peso',
-    intro: 'O peso não é determinado só pelo que você come. Hormônios como insulina, leptina, cortisol e grelina influenciam diretamente o acúmulo de gordura — e ignorá-los é um erro comum em tratamentos que falham.',
+    intro: 'O peso não é determinado só pelo que você come. Hormônios como insulina, leptina, cortisol e grelina influenciam diretamente o acúmulo de gordura, e ignorá-los é um erro comum em tratamentos que falham.',
     category: 'Ciência',
     readTime: '6 min',
     date: 'Julho 2026',
@@ -387,7 +387,7 @@ export const POSTS: Post[] = [
 <div class="resposta"><strong>Resposta rápida:</strong> insulina alta favorece armazenar gordura, a resistência à leptina faz o cérebro não registrar saciedade, a grelina sobe com dietas restritivas, o cortisol do estresse acumula gordura abdominal e a tireoide lenta reduz o metabolismo. Por isso tratar o peso começa por exames e avaliação clínica, para saber qual desses sistemas está ativo no seu caso.</div>
 <p>Quando falamos em emagrecimento, a equação "coma menos, gaste mais" captura apenas uma parte da realidade. O que poucos explicam é que hormônios regulam diretamente o quanto você come, onde o corpo armazena gordura e como o metabolismo funciona. Ignorar esse sistema é a principal razão pela qual tantos tratamentos falham.</p>
 <h2>Insulina: o hormônio do armazenamento</h2>
-<p>A insulina é produzida pelo pâncreas em resposta à glicose no sangue. Ela "abre a porta" das células para receber essa glicose como energia. O problema começa quando há exposição crônica a níveis elevados de insulina — geralmente por dietas ricas em carboidratos refinados e açúcar:</p>
+<p>A insulina é produzida pelo pâncreas em resposta à glicose no sangue. Ela "abre a porta" das células para receber essa glicose como energia. O problema começa quando há exposição crônica a níveis elevados de insulina, geralmente por dietas ricas em carboidratos refinados e açúcar:</p>
 <ul>
   <li>As células ficam menos sensíveis à insulina (resistência à insulina)</li>
   <li>O pâncreas produz mais insulina para compensar</li>
@@ -395,35 +395,37 @@ export const POSTS: Post[] = [
   <li>A resistência à insulina está diretamente associada ao ganho de gordura abdominal</li>
 </ul>
 <h2>Leptina: quando o cérebro não ouve a saciedade</h2>
-<p>A leptina é produzida pelo tecido adiposo e sinaliza ao cérebro que as reservas de energia estão adequadas — o sinal de "pare de comer". Em pessoas com obesidade, há um fenômeno chamado <strong>resistência à leptina</strong>: o cérebro recebe muito leptina (pois há muito tecido gorduroso), mas para de ouvi-la. O resultado é que a pessoa não sente saciedade adequada mesmo tendo reservas energéticas abundantes.</p>
+<p>A leptina é produzida pelo tecido adiposo e sinaliza ao cérebro que as reservas de energia estão adequadas, o sinal de "pare de comer". Em pessoas com obesidade, há um fenômeno chamado <strong>resistência à leptina</strong>: o cérebro recebe muito leptina (pois há muito tecido gorduroso), mas para de ouvi-la. O resultado é que a pessoa não sente saciedade adequada mesmo tendo reservas energéticas abundantes.</p>
 <!--CTA-->
 <h2>Grelina: o hormônio da fome</h2>
-<p>A grelina é produzida principalmente pelo estômago e sinaliza fome ao cérebro. Ela sobe antes das refeições e cai depois. Em pessoas que fazem dietas restritivas, a grelina fica cronicamente elevada — o organismo responde à restrição calórica aumentando o sinal de fome. É por isso que ficar com fome não é "frescura": é um hormônio dizendo ativamente ao cérebro para comer.</p>
+<p>A grelina é produzida principalmente pelo estômago e sinaliza fome ao cérebro. Ela sobe antes das refeições e cai depois. Em pessoas que fazem dietas restritivas, a grelina fica cronicamente elevada, o organismo responde à restrição calórica aumentando o sinal de fome. É por isso que ficar com fome não é "frescura": é um hormônio dizendo ativamente ao cérebro para comer.</p>
 <h2>Cortisol: o hormônio do estresse e da gordura abdominal</h2>
 <p>O cortisol é o hormônio do estresse. Em situações de estresse crônico, os níveis de cortisol ficam persistentemente elevados, o que:</p>
 <ul>
   <li>Aumenta o apetite, especialmente por alimentos calóricos</li>
   <li>Favorece o acúmulo de gordura visceral (abdominal)</li>
-  <li>Interfere na qualidade do sono — que por sua vez afeta grelina e leptina</li>
+  <li>Interfere na qualidade do sono, que por sua vez afeta grelina e leptina</li>
   <li>Contribui para resistência à insulina</li>
 </ul>
 <h2>Tireoide: o regulador do metabolismo</h2>
-<p>Os hormônios da tireoide controlam o ritmo metabólico basal. Quando a tireoide está funcionando abaixo do ideal (hipotireoidismo), o metabolismo desacelera, o cansaço aumenta e o peso sobe — mesmo com hábitos alimentares inalterados. É uma das condições mais comuns e mais subdiagnosticadas entre mulheres.</p>
+<p>Os hormônios da tireoide controlam o ritmo metabólico basal. Quando a tireoide está funcionando abaixo do ideal (hipotireoidismo), o metabolismo desacelera, o cansaço aumenta e o peso sobe, mesmo com hábitos alimentares inalterados. É uma das condições mais comuns e mais subdiagnosticadas entre mulheres.</p>
 <h2>Por que isso importa para o tratamento</h2>
-<p>Tratar o peso sem investigar esses sistemas hormonais é como tentar arrumar o telhado sem olhar para os alicerces. A avaliação médica completa identifica quais desses fatores estão ativos em cada paciente — e o plano de tratamento endereça especificamente o que foi encontrado.</p>`,
+<p>Tratar o peso sem investigar esses sistemas hormonais é como tentar arrumar o telhado sem olhar para os alicerces. A avaliação médica completa identifica quais desses fatores estão ativos em cada paciente, e o plano de tratamento endereça especificamente o que foi encontrado.</p>`,
   },
   {
     slug: 'perda-de-peso-saudavel-quantos-kg-por-mes',
     num: 10,
-    title: 'Quantos Kg por Mês é Saudável Perder? A Resposta é 2 a 4 kg',
+    title: 'Quantos Kg É Saudável Perder por Mês? Tabela por Peso (2 a 4 kg)',
     shortTitle: 'Quanto Kg por Mês é Seguro Emagrecer',
     intro: 'Emagrecer rápido parece ótimo, até você descobrir o preço. Perda de cabelo, perda de músculo, cálculos na vesícula e efeito sanfona. Entenda por que o ritmo certo é fundamental.',
     category: 'Saúde',
-    readTime: '8 min',
+    readTime: '10 min',
     date: 'Julho 2026',
-    metaDesc: 'Quantos kg por mês é saudável perder: 0,5 a 1% do peso por semana (2 a 4 kg por mês), tabela por peso inicial, com e sem medicação, sinais de que está rápido demais.',
+    metaDesc: 'O saudável é perder de 2 a 4 kg por mês (0,5 a 1% do peso por semana). Veja a tabela por peso, se 3, 4 ou 5 kg em 1 mês é normal e quanto dá em 3 meses.',
     related: ['bioimpedancia-o-que-e', 'quanto-emagrece-com-injetavel', 'efeito-sanfona-por-que-o-peso-volta', 'como-ler-resultado-bioimpedancia', 'clinica-emagrecimento-sao-jose-sc'],
     faq: [
+      { q: 'Perder 3 kg em 1 mês é bom?', a: 'Sim. Para a maioria das pessoas, 3 kg em um mês está dentro da faixa saudável de 2 a 4 kg. O que confirma se foi um bom mês é a bioimpedância mostrar que a perda veio de gordura, com a massa muscular preservada.' },
+      { q: 'Quantos kg dá para perder em 3 meses?', a: 'No ritmo saudável, de 6 a 12 kg para a maioria, dependendo do peso inicial. Como referência, perder 5% do peso em 3 meses já traz benefício para a saúde. Cada caso é avaliado em consulta e não é promessa de resultado.' },
       { q: 'Quantos kg por semana é saudável perder?', a: 'De 0,5 a 1 kg por semana, o que dá 2 a 4 kg por mês. Nesse ritmo a maior parte do peso perdido é gordura, e o corpo tem tempo de se adaptar sem perder músculo em excesso.' },
       { q: 'É possível perder 5 kg em um mês com saúde?', a: 'Nos primeiros meses, algumas pessoas perdem um pouco acima da faixa, em parte por água e volume. Como regra, perdas muito acima de 4 kg por mês aumentam o risco de perda de músculo, queda de cabelo e efeito sanfona, e só devem acontecer com supervisão médica.' },
       { q: 'Perder peso rápido faz cair cabelo?', a: 'Pode. A queda (eflúvio telógeno) costuma aparecer 2 a 4 meses depois de uma restrição muito severa e tende a se resolver quando o corpo se reequilibra. É um dos sinais de que o ritmo foi rápido demais.' },
@@ -459,6 +461,33 @@ export const POSTS: Post[] = [
   </tbody>
 </table>
 <p>Repare que quem pesa mais perde mais quilos no mesmo ritmo percentual, e isso é esperado. Comparar o seu número com o de outra pessoa quase nunca faz sentido.</p>
+
+<h2>Perder 3, 4 ou 5 kg em 1 mês é normal?</h2>
+<table>
+  <thead><tr><th>Perda em 1 mês</th><th>Como interpretar</th></tr></thead>
+  <tbody>
+    <tr><td><strong>1 a 2 kg</strong></td><td>Ritmo tranquilo e saudável. Comum em quem parte de um peso menor ou já está há meses em tratamento.</td></tr>
+    <tr><td><strong>2 a 4 kg</strong></td><td>Faixa de referência para a maioria das pessoas.</td></tr>
+    <tr><td><strong>5 kg</strong></td><td>Pode ser normal no primeiro mês, quando boa parte é água, ou em quem pesa mais de 110 kg. Repetido por vários meses, pede revisão do plano.</td></tr>
+    <tr><td><strong>Mais de 6 kg</strong></td><td>Rápido demais para a maioria. Aumenta o risco de perder músculo e deve ser acompanhado de perto.</td></tr>
+  </tbody>
+</table>
+<p>São referências gerais. O mesmo número pode ser adequado para uma pessoa e excessivo para outra, e é isso que a consulta avalia.</p>
+
+<h2>Quantos kg dá para perder em 3 meses e em 6 meses</h2>
+<table>
+  <thead><tr><th>Peso inicial</th><th>Em 3 meses (referência)</th><th>Em 6 meses (referência)</th></tr></thead>
+  <tbody>
+    <tr><td>70 kg</td><td>4 a 8 kg</td><td>7 a 12 kg</td></tr>
+    <tr><td>90 kg</td><td>5 a 10 kg</td><td>9 a 16 kg</td></tr>
+    <tr><td>110 kg</td><td>6 a 12 kg</td><td>11 a 20 kg</td></tr>
+    <tr><td>130 kg</td><td>7 a 14 kg</td><td>13 a 23 kg</td></tr>
+  </tbody>
+</table>
+<p>A conta parte da faixa de 0,5 a 1% por semana e considera que o ritmo diminui com o tempo. Perder 5% do peso inicial já melhora glicose, pressão e gordura no fígado. Não é promessa: é uma referência para calibrar a expectativa.</p>
+
+<h2>Quantos kg de gordura dá para perder em um mês</h2>
+<p>Nem todo quilo perdido é gordura. Em um emagrecimento bem conduzido, com proteína suficiente e treino de força, a maior parte da perda é gordura: algo como três quartos ou mais. Em dietas muito restritivas, essa proporção cai e o músculo vai junto. Por isso 2 kg perdidos com músculo preservado valem mais do que 5 kg perdidos de qualquer jeito. Veja <a href="/blog/perda-de-massa-muscular-com-canetas-como-evitar">como evitar a perda de massa muscular</a>.</p>
 
 <h2>Com e sem medicação: o que muda no ritmo</h2>
 <p>Sem medicação, com alimentação ajustada, atividade física e acompanhamento, a referência é a da tabela: 2 a 4 kg por mês para a maioria, com o ritmo caindo ao longo dos meses.</p>
@@ -514,9 +543,9 @@ export const POSTS: Post[] = [
   {
     slug: 'primeira-consulta-medica-emagrecimento',
     num: 11,
-    title: 'Primeira Consulta com Médica de Emagrecimento: O Que Acontece, O Que Levar e O Que Esperar',
+    title: 'Primeira Consulta com Médica de Emagrecimento: O Que Levar e O Que Esperar',
     shortTitle: 'Primeira Consulta: O Que Esperar',
-    intro: 'Marcar a primeira consulta é fácil. Saber o que vai acontecer lá dentro ajuda a chegar preparada — e aproveitar muito mais o tempo com a médica.',
+    intro: 'Marcar a primeira consulta é fácil. Saber o que vai acontecer lá dentro ajuda a chegar preparada, e aproveitar muito mais o tempo com a médica.',
     category: 'Tratamento',
     readTime: '4 min',
     date: 'Julho 2026',
@@ -530,39 +559,39 @@ export const POSTS: Post[] = [
     ],
     content: `
 <div class="resposta"><strong>Resposta rápida:</strong> a primeira consulta dura cerca de 90 minutos e inclui bioimpedância na hora, conversa detalhada sobre histórico de peso, tentativas anteriores, sono e rotina, exame físico básico e revisão dos exames que você trouxer. Você sai com o laudo explicado, uma avaliação completa e a orientação inicial de tratamento, sem julgamento sobre o peso.</div>
-<p>Muitas pessoas adiam a consulta porque não sabem o que vai acontecer — e o desconhecido gera ansiedade. Este artigo detalha exatamente o que você vai encontrar, para que você chegue preparada e aproveite ao máximo o tempo com a médica.</p>
+<p>Muitas pessoas adiam a consulta porque não sabem o que vai acontecer, e o desconhecido gera ansiedade. Este artigo detalha exatamente o que você vai encontrar, para que você chegue preparada e aproveite ao máximo o tempo com a médica.</p>
 <h2>O que levar na primeira consulta</h2>
 <ul>
-  <li><strong>Exames recentes</strong> (últimos 6 a 12 meses): glicemia, insulina, hemograma, perfil lipídico, TSH/T4, vitamina D, vitamina B12 — se tiver, ótimo. Se não tiver, não é problema</li>
+  <li><strong>Exames recentes</strong> (últimos 6 a 12 meses): glicemia, insulina, hemograma, perfil lipídico, TSH/T4, vitamina D, vitamina B12, se tiver, ótimo. Se não tiver, não é problema</li>
   <li><strong>Lista de medicamentos</strong> em uso (inclusive suplementos, anticoncepcional, remédio para pressão)</li>
   <li><strong>Histórico de peso:</strong> quanto você pesava antes, quando começou a ganhar, quais tratamentos já tentou</li>
-  <li>Roupas confortáveis — a bioimpedância é feita com a paciente de pé ou deitada sobre a balança de análise</li>
+  <li>Roupas confortáveis, a bioimpedância é feita com a paciente de pé ou deitada sobre a balança de análise</li>
 </ul>
 <h2>O que acontece durante a consulta</h2>
-<p><strong>Bioimpedância:</strong> realizada no início da consulta. Você fica descalça sobre o equipamento por cerca de 30 segundos. O laudo mostra composição corporal completa — gordura, músculo, hidratação, metabolismo basal.</p>
-<p><strong>Anamnese:</strong> a médica vai perguntar sobre histórico de peso, tentativas anteriores, como é sua alimentação, sono, nível de estresse, atividade física, condições de saúde e uso de medicamentos. É uma conversa, não um interrogatório — e quanto mais honesta você for, melhor o plano que será montado.</p>
+<p><strong>Bioimpedância:</strong> realizada no início da consulta. Você fica descalça sobre o equipamento por cerca de 30 segundos. O laudo mostra composição corporal completa, gordura, músculo, hidratação, metabolismo basal.</p>
+<p><strong>Anamnese:</strong> a médica vai perguntar sobre histórico de peso, tentativas anteriores, como é sua alimentação, sono, nível de estresse, atividade física, condições de saúde e uso de medicamentos. É uma conversa, não um interrogatório, e quanto mais honesta você for, melhor o plano que será montado.</p>
 <p><strong>Exame físico básico:</strong> pressão arterial, avaliação geral do estado de saúde.</p>
 <p><strong>Revisão de exames:</strong> se você trouxer exames recentes (dos últimos 12 meses), a médica já os inclui na avaliação do mesmo dia.</p>
 <!--CTA-->
 <h2>O que você vai ouvir que pode surpreender</h2>
-<p>Uma coisa que muitas pacientes relatam da primeira consulta com a Dra. Isabel: a ausência de julgamento. Não há crítica sobre o peso, sobre tentativas anteriores que não funcionaram ou sobre escolhas alimentares. O objetivo é entender, não culpar — e construir juntas uma estratégia que funcione para a sua realidade.</p>
+<p>Uma coisa que muitas pacientes relatam da primeira consulta com a Dra. Isabel: a ausência de julgamento. Não há crítica sobre o peso, sobre tentativas anteriores que não funcionaram ou sobre escolhas alimentares. O objetivo é entender, não culpar, e construir juntas uma estratégia que funcione para a sua realidade.</p>
 <h2>O que você vai sair com</h2>
 <ul>
   <li>O laudo da bioimpedância explicado</li>
   <li>Uma avaliação completa do seu quadro de saúde</li>
   <li>Orientações iniciais de tratamento</li>
 </ul>
-<p>Você sai da primeira consulta com uma avaliação completa e uma orientação inicial de tratamento — não precisa esperar uma segunda consulta para começar.</p>
+<p>Você sai da primeira consulta com uma avaliação completa e uma orientação inicial de tratamento, não precisa esperar uma segunda consulta para começar.</p>
 <h2>Dúvidas frequentes antes da consulta</h2>
-<p><strong>"Tenho vergonha do meu peso."</strong> É a dúvida mais comum. E é completamente desnecessária. A médica já cuidou de pacientes com todos os perfis de peso e de trajetória — e o consultório é um espaço de acolhimento, não de julgamento.</p>
+<p><strong>"Tenho vergonha do meu peso."</strong> É a dúvida mais comum. E é completamente desnecessária. A médica já cuidou de pacientes com todos os perfis de peso e de trajetória, e o consultório é um espaço de acolhimento, não de julgamento.</p>
 <p><strong>"Preciso chegar com tudo organizado?"</strong> Não. Venha como você está. Qualquer informação que faltar, a médica pergunta na consulta.</p>`,
   },
   {
     slug: 'quando-procurar-medico-para-emagrecer',
     num: 12,
-    title: 'Quando Procurar um Médico para Emagrecer — Sinais de Que a Dieta Sozinha Não Basta',
+    title: 'Quando Procurar um Médico para Emagrecer: Sinais de Que a Dieta Não Basta',
     shortTitle: 'Quando Procurar um Médico para Emagrecer',
-    intro: 'Você já tentou emagrecer mais de uma vez e sempre voltou ao ponto de partida? Isso não é falta de força de vontade — e este artigo explica por quê, e quando o acompanhamento médico muda tudo.',
+    intro: 'Você já tentou emagrecer mais de uma vez e sempre voltou ao ponto de partida? Isso não é falta de força de vontade, e este artigo explica por quê, e quando o acompanhamento médico muda tudo.',
     category: 'Emagrecimento',
     readTime: '5 min',
     date: 'Julho 2026',
@@ -576,41 +605,41 @@ export const POSTS: Post[] = [
     ],
     content: `
 <div class="resposta"><strong>Resposta rápida:</strong> vale procurar médico quando você já tentou mais de duas vezes com disciplina e não sustentou o resultado por 6 meses, quando a balança não se move mesmo "fazendo tudo certo", quando o IMC está acima de 30 ou quando há pressão alta, diabetes, apneia, SOP ou sofrimento com a comida. Dois desses sinais já justificam uma avaliação.</div>
-<p>Todo mundo sabe o que fazer para emagrecer, certo? Comer menos, se mexer mais. Parece simples. Então por que tanta gente tenta — com disciplina, com esforço real — e não consegue resultados duradouros?</p>
+<p>Todo mundo sabe o que fazer para emagrecer, certo? Comer menos, se mexer mais. Parece simples. Então por que tanta gente tenta, com disciplina, com esforço real, e não consegue resultados duradouros?</p>
 <p>A resposta está na biologia, não na força de vontade. E entender isso é o primeiro passo para sair do ciclo de tentativas frustradas.</p>
 <h2>Por que a dieta sozinha quase sempre falha</h2>
-<p>Quando você restringe calorias, o seu corpo entende que está passando por uma escassez. A resposta dele é automática: reduz o metabolismo, aumenta o hormônio da fome (grelina) e diminui o da saciedade (leptina). É um mecanismo de sobrevivência que evoluiu ao longo de milênios — e ele age contra você toda vez que você tenta emagrecer sem o suporte certo.</p>
-<p>Isso explica por que tantas pessoas conseguem emagrecer no começo e depois empacam. Ou pior: emagrecem, param a dieta e recuperam tudo em poucos meses. <strong>Não é fraqueza — é fisiologia.</strong></p>
+<p>Quando você restringe calorias, o seu corpo entende que está passando por uma escassez. A resposta dele é automática: reduz o metabolismo, aumenta o hormônio da fome (grelina) e diminui o da saciedade (leptina). É um mecanismo de sobrevivência que evoluiu ao longo de milênios, e ele age contra você toda vez que você tenta emagrecer sem o suporte certo.</p>
+<p>Isso explica por que tantas pessoas conseguem emagrecer no começo e depois empacam. Ou pior: emagrecem, param a dieta e recuperam tudo em poucos meses. <strong>Não é fraqueza, é fisiologia.</strong></p>
 <h2>Sinais de que chegou a hora de buscar acompanhamento médico</h2>
 <p>Nem todo mundo precisa de um médico para emagrecer. Mas para muitas pessoas, o acompanhamento médico é a diferença entre um resultado duradouro e mais um ciclo de frustração. Veja os sinais:</p>
 <ul>
   <li><strong>Você já tentou mais de duas vezes</strong> com disciplina real e não sustentou o resultado por mais de 6 meses</li>
   <li><strong>Você perdeu peso, mas se sente pior:</strong> cansaço excessivo, queda de cabelo, irritabilidade, fome constante</li>
-  <li><strong>A balança não se move</strong> mesmo fazendo &quot;tudo certo&quot; — pode indicar resistência à insulina ou hipotireoidismo</li>
-  <li><strong>Seu IMC está acima de 30</strong> — nessa faixa, mudanças isoladas de estilo de vida têm taxa de sucesso baixa a longo prazo</li>
+  <li><strong>A balança não se move</strong> mesmo fazendo &quot;tudo certo&quot;, pode indicar resistência à insulina ou hipotireoidismo</li>
+  <li><strong>Seu IMC está acima de 30</strong>, nessa faixa, mudanças isoladas de estilo de vida têm taxa de sucesso baixa a longo prazo</li>
   <li><strong>Você tem condições associadas:</strong> pressão alta, diabetes tipo 2, apneia do sono, síndrome dos ovários policísticos</li>
-  <li><strong>A sua relação com a comida causa sofrimento</strong> — ansiedade, culpa intensa, episódios de compulsão</li>
+  <li><strong>A sua relação com a comida causa sofrimento</strong>, ansiedade, culpa intensa, episódios de compulsão</li>
 </ul>
 <p>Se você se identificou com pelo menos dois desses pontos, o acompanhamento médico provavelmente vai mudar o seu resultado.</p>
 <!--CTA-->
 <h2>O que um médico de emagrecimento faz de diferente</h2>
-<p>Uma consulta de emagrecimento não é chegar e sair com uma receita. É uma avaliação completa que investiga <em>por que</em> você está engordando — e não apenas <em>quanto</em> você está pesando.</p>
+<p>Uma consulta de emagrecimento não é chegar e sair com uma receita. É uma avaliação completa que investiga <em>por que</em> você está engordando, e não apenas <em>quanto</em> você está pesando.</p>
 <ul>
-  <li><strong>Bioimpedância:</strong> análise precisa de composição corporal — gordura, músculo, hidratação, metabolismo basal</li>
+  <li><strong>Bioimpedância:</strong> análise precisa de composição corporal, gordura, músculo, hidratação, metabolismo basal</li>
   <li><strong>Histórico metabólico:</strong> quantas vezes você emagreceu e engordou, como seu corpo respondeu</li>
   <li><strong>Exames laboratoriais:</strong> análise do estado metabólico geral para identificar condições que dificultam o emagrecimento</li>
   <li><strong>Fatores comportamentais:</strong> sono, estresse, padrões alimentares</li>
 </ul>
 <h2>Não espere mais</h2>
-<p>Muitas pacientes chegam ao consultório depois de anos tentando sozinhas. Elas esperaram até o sobrepeso virar obesidade, até a pressão subir. O tratamento funciona em todos os estágios — mas é sempre mais fácil e mais eficiente quando começa antes.</p>
+<p>Muitas pacientes chegam ao consultório depois de anos tentando sozinhas. Elas esperaram até o sobrepeso virar obesidade, até a pressão subir. O tratamento funciona em todos os estágios, mas é sempre mais fácil e mais eficiente quando começa antes.</p>
 <p>Se você está pensando nisso há algum tempo, o melhor momento para dar o primeiro passo é agora.</p>`,
   },
   {
     slug: 'bioimpedancia-sao-jose-sc',
     num: 14,
-    title: 'Bioimpedância em São José/SC — Onde Fazer e Como Interpretar os Resultados',
+    title: 'Bioimpedância em São José/SC: Onde Fazer e Como Interpretar',
     shortTitle: 'Bioimpedância em São José/SC',
-    intro: 'A bioimpedância é o exame que mostra a composição real do seu corpo — não apenas o peso. Saiba onde realizar em São José/SC, como se preparar e o que os números significam.',
+    intro: 'A bioimpedância é o exame que mostra a composição real do seu corpo, não apenas o peso. Saiba onde realizar em São José/SC, como se preparar e o que os números significam.',
     category: 'Exames',
     readTime: '4 min',
     date: 'Julho 2026',
@@ -625,24 +654,24 @@ export const POSTS: Post[] = [
     ],
     content: `
 <div class="resposta"><strong>Resposta rápida:</strong> em São José/SC, a bioimpedância é feita na clínica da <strong>Dra. Isabel Aragão (CRM-SC 26139)</strong>, Kennedy Towers, bairro Campinas, como parte da consulta de emagrecimento: o exame é realizado e interpretado na mesma hora, pela médica. Prepare-se com hidratação normal, sem álcool no dia anterior e sem exercício intenso nas 12 horas antes. Agende pelo WhatsApp <a href="https://wa.me/5548991593468">(48) 99159-3468</a>.</div>
-<p>Se você mora em São José ou na Grande Florianópolis e quer fazer uma avaliação de composição corporal por bioimpedância, este artigo explica tudo o que você precisa saber — onde realizar, como se preparar e como interpretar o que o laudo diz.</p>
+<p>Se você mora em São José ou na Grande Florianópolis e quer fazer uma avaliação de composição corporal por bioimpedância, este artigo explica tudo o que você precisa saber, onde realizar, como se preparar e como interpretar o que o laudo diz.</p>
 <h2>O que é e para que serve</h2>
 <p>A bioimpedância é um exame que analisa a composição do seu corpo através da passagem de uma corrente elétrica de baixíssima intensidade (imperceptível). Ela mede separadamente:</p>
 <ul>
   <li>Massa de gordura (total e percentual)</li>
   <li>Massa muscular e massa magra</li>
   <li>Gordura visceral (a que envolve os órgãos)</li>
-  <li>Taxa metabólica basal — quantas calorias você gasta em repouso</li>
+  <li>Taxa metabólica basal, quantas calorias você gasta em repouso</li>
   <li>Hidratação corporal</li>
 </ul>
-<p>Essas informações são muito mais úteis para guiar um tratamento de emagrecimento do que o peso na balança — que não diferencia gordura de músculo de água.</p>
+<p>Essas informações são muito mais úteis para guiar um tratamento de emagrecimento do que o peso na balança, que não diferencia gordura de músculo de água.</p>
 <h2>Onde fazer bioimpedância em São José/SC</h2>
-<p>A bioimpedância está disponível na Clínica da Dra. Isabel Aragão (CRM-SC 26139), em São José/SC. O exame é realizado como parte da consulta de avaliação de emagrecimento — e os resultados são interpretados pela médica na mesma consulta, já relacionando com o histórico e os objetivos de cada paciente.</p>
+<p>A bioimpedância está disponível na Clínica da Dra. Isabel Aragão (CRM-SC 26139), em São José/SC. O exame é realizado como parte da consulta de avaliação de emagrecimento, e os resultados são interpretados pela médica na mesma consulta, já relacionando com o histórico e os objetivos de cada paciente.</p>
 <!--CTA-->
 <h2>Como se preparar para o exame</h2>
 <p>Para garantir um resultado preciso:</p>
 <ul>
-  <li><strong>Hidratação normal:</strong> beba água normalmente nos dias anteriores — não exagere nem restrinja</li>
+  <li><strong>Hidratação normal:</strong> beba água normalmente nos dias anteriores, não exagere nem restrinja</li>
   <li><strong>Sem exercício intenso</strong> nas 12 horas anteriores</li>
   <li><strong>Sem álcool</strong> no dia anterior</li>
   <li><strong>Horário:</strong> realize sempre no mesmo horário do dia para comparações ao longo do tratamento (de preferência pela manhã, em jejum de 4 horas)</li>
@@ -650,9 +679,9 @@ export const POSTS: Post[] = [
   <li><strong>Roupas:</strong> venha de roupa leve e fique descalça durante o exame</li>
 </ul>
 <h2>Com que frequência repetir</h2>
-<p>Durante o tratamento, a bioimpedância é repetida a cada 30 a 60 dias. Esse intervalo é o suficiente para que mudanças reais sejam detectadas e o plano seja ajustado com base nos dados atuais. Fazer semanalmente não é recomendado — variações naturais de hidratação podem criar falsa impressão de progresso ou regressão.</p>
+<p>Durante o tratamento, a bioimpedância é repetida a cada 30 a 60 dias. Esse intervalo é o suficiente para que mudanças reais sejam detectadas e o plano seja ajustado com base nos dados atuais. Fazer semanalmente não é recomendado, variações naturais de hidratação podem criar falsa impressão de progresso ou regressão.</p>
 <h2>Como ler o laudo</h2>
-<p>O número mais importante não é o peso total — é a relação entre massa de gordura e massa magra. O objetivo do tratamento é reduzir a gordura enquanto preserva (ou aumenta) o músculo. Se o peso caiu 2 kg mas a massa muscular também caiu, o resultado não é bom. Se o peso caiu 2 kg e a massa muscular se manteve ou subiu, o resultado é excelente — mesmo que pareça pouco na balança.</p>
+<p>O número mais importante não é o peso total, é a relação entre massa de gordura e massa magra. O objetivo do tratamento é reduzir a gordura enquanto preserva (ou aumenta) o músculo. Se o peso caiu 2 kg mas a massa muscular também caiu, o resultado não é bom. Se o peso caiu 2 kg e a massa muscular se manteve ou subiu, o resultado é excelente, mesmo que pareça pouco na balança.</p>
 <h2>Onde fica a clínica em São José</h2>
 <p>A clínica da Dra. Isabel Aragão fica no <strong>Kennedy Towers, Av. Mal. Castelo Branco, 65, Sala 1102 B, bairro Campinas, São José/SC</strong> (CEP 88101-020), vizinho ao Kobrasol. Atendimento de <strong>segunda a sexta, das 8h às 18h</strong>, com hora marcada. Agendamento pelo WhatsApp <a href="https://wa.me/5548991593468">(48) 99159-3468</a>. Veja a localização no <a href="https://maps.google.com/?cid=12061819971878830027" rel="noopener">Google Maps</a>.</p>
 <p>Recebemos pacientes de todos os bairros de São José (Campinas, Kobrasol, Barreiros, Forquilhinhas, Fazenda Santo Antônio, Praia Comprida, Bela Vista, Roçado, Areias, Serraria) e das cidades vizinhas: <a href="/blog/medica-emagrecimento-florianopolis">Florianópolis</a>, <a href="/blog/medica-emagrecimento-palhoca">Palhoça</a> e <a href="/blog/medica-emagrecimento-biguacu">Biguaçu</a>. Quem não pode vir presencialmente pode fazer o acompanhamento online; a bioimpedância, por exigir o aparelho, é sempre presencial.</p>
@@ -661,7 +690,7 @@ export const POSTS: Post[] = [
   {
     slug: 'como-escolher-medico-emagrecimento',
     num: 15,
-    title: 'Como Escolher o Médico Certo para Tratamento de Emagrecimento (O Que Avaliar)',
+    title: 'Como Escolher um Médico para Emagrecer: O Que Avaliar',
     shortTitle: 'Como Escolher o Médico Certo para Emagrecer',
     intro: 'Com tantos médicos, clínicas e promessas no mercado, como diferenciar um tratamento sério de uma abordagem que vai te frustrar? Alguns critérios claros ajudam a fazer a escolha certa.',
     category: 'Tratamento',
@@ -677,7 +706,7 @@ export const POSTS: Post[] = [
     ],
     content: `
 <div class="resposta"><strong>Resposta rápida:</strong> escolha um médico com CRM ativo (confira no site do CFM), que comunique dentro das regras do conselho (sem antes e depois nem promessa de quilos), que avalie antes de prescrever (bioimpedância, histórico, exames) e que ofereça acompanhamento depois da prescrição. Promessa de resultado em prazo fixo e pacote com medicamento sem avaliação são sinais de alerta.</div>
-<p>O mercado de emagrecimento é enorme — e, infelizmente, cheio de profissionais que oferecem resultados rápidos sem a estrutura necessária para entregá-los com segurança. Saber o que avaliar antes de iniciar um tratamento pode poupar meses de frustração.</p>
+<p>O mercado de emagrecimento é enorme, e, infelizmente, cheio de profissionais que oferecem resultados rápidos sem a estrutura necessária para entregá-los com segurança. Saber o que avaliar antes de iniciar um tratamento pode poupar meses de frustração.</p>
 <h2>O que verificar antes da consulta</h2>
 <ul>
   <li><strong>CRM ativo:</strong> todo médico deve ter registro ativo no Conselho Regional de Medicina. Você pode verificar no site do CFM (cfm.org.br) buscando pelo nome ou CRM. Desconfie de qualquer profissional que não divulgue o CRM ou que use títulos como "especialista" sem registro.</li>
@@ -711,13 +740,13 @@ export const POSTS: Post[] = [
   <li>"Como você ajusta o plano se o resultado não está vindo?"</li>
 </ul>
 <h2>Uma relação de longo prazo</h2>
-<p>O tratamento de emagrecimento não é um episódio — é um processo. O médico certo é aquele com quem você vai construir uma relação de confiança ao longo do tempo. Vale investir na escolha certa desde o início.</p>
+<p>O tratamento de emagrecimento não é um episódio, é um processo. O médico certo é aquele com quem você vai construir uma relação de confiança ao longo do tempo. Vale investir na escolha certa desde o início.</p>
 <p>A Dra. Isabel Aragão (CRM-SC 26139) atende em São José/SC com avaliação completa, bioimpedância e acompanhamento individualizado. Você sai da primeira consulta com uma avaliação completa e uma orientação inicial de tratamento.</p>`,
   },
   {
     slug: 'tirzepatida-florianopolis',
     num: 13,
-    title: 'Tirzepatida em Florianópolis e São José/SC — Médica, Prescrição e Acompanhamento',
+    title: 'Tirzepatida em Florianópolis e São José/SC: Médica, Prescrição e Acompanhamento',
     shortTitle: 'Tirzepatida em Florianópolis',
     intro: 'Se você está procurando tirzepatida em Florianópolis ou na região de São José/SC, este artigo explica o que você precisa saber sobre o tratamento e onde encontrar acompanhamento adequado.',
     category: 'Medicamentos',
@@ -735,33 +764,33 @@ export const POSTS: Post[] = [
 <div class="resposta"><strong>Resposta rápida:</strong> a tirzepatida (Mounjaro) é um injetável semanal que age em dois hormônios do apetite, GLP-1 e GIP, com perda média de 15% a 22% do peso em 72 semanas nos estudos. Em Florianópolis e São José, a Dra. Isabel Aragão (CRM-SC 26139) avalia a indicação, prescreve e acompanha o tratamento com bioimpedância; a aplicação pode ser feita na clínica, em São José. <a href="/blog/tema/tirzepatida-mounjaro">Guia completo sobre tirzepatida</a>.</div>
 <p>Se você chegou até aqui buscando tirzepatida em Florianópolis ou na região de São José/SC, provavelmente já conhece o medicamento e está procurando onde iniciar ou continuar o tratamento com acompanhamento adequado. Este artigo explica o que você precisa saber.</p>
 <h2>O que é a tirzepatida</h2>
-<p>A tirzepatida é um medicamento injetável de uso semanal desenvolvido para o tratamento da obesidade. Ela pertence a uma nova geração de tratamentos: atua como agonista dual de GLP-1 e GIP — dois hormônios intestinais que influenciam o apetite, a saciedade e o controle da glicose no sangue. Essa ação dupla é o que diferencia a tirzepatida de outros medicamentos da mesma família.</p>
-<p>Os ensaios clínicos mostraram reduções médias de peso de 15% a 22% em 72 semanas de tratamento — resultados que colocam a tirzepatida entre os medicamentos mais eficazes disponíveis para obesidade.</p>
+<p>A tirzepatida é um medicamento injetável de uso semanal desenvolvido para o tratamento da obesidade. Ela pertence a uma nova geração de tratamentos: atua como agonista dual de GLP-1 e GIP, dois hormônios intestinais que influenciam o apetite, a saciedade e o controle da glicose no sangue. Essa ação dupla é o que diferencia a tirzepatida de outros medicamentos da mesma família.</p>
+<p>Os ensaios clínicos mostraram reduções médias de peso de 15% a 22% em 72 semanas de tratamento, resultados que colocam a tirzepatida entre os medicamentos mais eficazes disponíveis para obesidade.</p>
 <h2>Como funciona na prática</h2>
-<p>A aplicação é subcutânea (sob a pele), geralmente no abdômen, coxa ou parte de trás do braço, uma vez por semana. O tratamento começa com doses menores, que sobem gradualmente conforme a tolerância — protocolo necessário para minimizar os efeitos colaterais gastrointestinais mais comuns no início, como náusea e desconforto.</p>
-<p>Os primeiros efeitos costumam aparecer nas semanas iniciais: redução da fome, saciedade mais rápida durante as refeições e menos interesse em comer entre elas. Os resultados de composição corporal — perda de gordura com preservação de músculo — se consolidam ao longo de meses de tratamento contínuo.</p>
+<p>A aplicação é subcutânea (sob a pele), geralmente no abdômen, coxa ou parte de trás do braço, uma vez por semana. O tratamento começa com doses menores, que sobem gradualmente conforme a tolerância, protocolo necessário para minimizar os efeitos colaterais gastrointestinais mais comuns no início, como náusea e desconforto.</p>
+<p>Os primeiros efeitos costumam aparecer nas semanas iniciais: redução da fome, saciedade mais rápida durante as refeições e menos interesse em comer entre elas. Os resultados de composição corporal, perda de gordura com preservação de músculo, se consolidam ao longo de meses de tratamento contínuo.</p>
 <h2>Quem pode usar</h2>
-<p>A indicação geral é para adultos com IMC igual ou superior a 30 (obesidade), ou com IMC entre 27 e 30 associado a comorbidades como diabetes tipo 2, hipertensão ou alterações no colesterol. Existem contraindicações específicas — histórico pessoal ou familiar de carcinoma medular de tireoide e síndrome de neoplasia endócrina múltipla tipo 2, entre outras — que a avaliação médica identifica antes de qualquer prescrição.</p>
+<p>A indicação geral é para adultos com IMC igual ou superior a 30 (obesidade), ou com IMC entre 27 e 30 associado a comorbidades como diabetes tipo 2, hipertensão ou alterações no colesterol. Existem contraindicações específicas, histórico pessoal ou familiar de carcinoma medular de tireoide e síndrome de neoplasia endócrina múltipla tipo 2, entre outras, que a avaliação médica identifica antes de qualquer prescrição.</p>
 <!--CTA-->
 <h2>Por que exige acompanhamento médico</h2>
-<p>A tirzepatida é um medicamento de uso controlado — não um suplemento. Exige prescrição e, mais do que isso, acompanhamento regular ao longo do tratamento. Os motivos são concretos:</p>
+<p>A tirzepatida é um medicamento de uso controlado, não um suplemento. Exige prescrição e, mais do que isso, acompanhamento regular ao longo do tratamento. Os motivos são concretos:</p>
 <ul>
   <li>A dose precisa ser ajustada progressivamente com base na tolerância e na resposta individual</li>
-  <li>Efeitos colaterais precisam ser monitorados e manejados — especialmente nos primeiros meses</li>
+  <li>Efeitos colaterais precisam ser monitorados e manejados, especialmente nos primeiros meses</li>
   <li>A composição corporal deve ser acompanhada por bioimpedância para garantir perda de gordura, não de músculo</li>
-  <li>O medicamento é um recurso dentro de um plano de tratamento — não funciona de forma isolada com resultados duradouros</li>
+  <li>O medicamento é um recurso dentro de um plano de tratamento, não funciona de forma isolada com resultados duradouros</li>
 </ul>
-<p>Quem adquire tirzepatida sem acompanhamento médico frequentemente enfrenta efeitos colaterais sem suporte, ajuste inadequado de dose e perda significativa de massa muscular — comprometendo saúde e resultado.</p>
+<p>Quem adquire tirzepatida sem acompanhamento médico frequentemente enfrenta efeitos colaterais sem suporte, ajuste inadequado de dose e perda significativa de massa muscular, comprometendo saúde e resultado.</p>
 <h2>Tirzepatida em Florianópolis e São José/SC</h2>
-<p>A Dra. Isabel Aragão (CRM-SC 26139) atende presencialmente em São José/SC com foco em emagrecimento e obesidade. A avaliação inicial inclui bioimpedância completa e revisão do histórico de saúde — o conjunto necessário para definir se a tirzepatida é indicada para o seu caso específico e, quando indicada, iniciar o tratamento com segurança e acompanhamento próximo.</p>
+<p>A Dra. Isabel Aragão (CRM-SC 26139) atende presencialmente em São José/SC com foco em emagrecimento e obesidade. A avaliação inicial inclui bioimpedância completa e revisão do histórico de saúde, o conjunto necessário para definir se a tirzepatida é indicada para o seu caso específico e, quando indicada, iniciar o tratamento com segurança e acompanhamento próximo.</p>
 <p>O atendimento também está disponível online para pacientes de outras regiões de Santa Catarina e do Brasil, com avaliação de composição corporal realizada por aplicativo.</p>
 <h2>O que esperar do tratamento</h2>
-<p>Com indicação correta e acompanhamento adequado, os primeiros resultados de composição corporal costumam aparecer nos três a seis primeiros meses. O objetivo não é um número específico na balança — é redução de gordura com preservação de massa muscular, melhora dos indicadores metabólicos e uma relação mais tranquila com a fome e a alimentação ao longo do tempo.</p>`,
+<p>Com indicação correta e acompanhamento adequado, os primeiros resultados de composição corporal costumam aparecer nos três a seis primeiros meses. O objetivo não é um número específico na balança, é redução de gordura com preservação de massa muscular, melhora dos indicadores metabólicos e uma relação mais tranquila com a fome e a alimentação ao longo do tempo.</p>`,
   },
   {
     slug: 'mounjaro-florianopolis',
     num: 16,
-    title: 'Mounjaro em Florianópolis — O Que É, Onde Encontrar Médico e Como Funciona o Tratamento',
+    title: 'Mounjaro em Florianópolis: Médica, Receita e Como Funciona o Tratamento',
     shortTitle: 'Mounjaro em Florianópolis',
     intro: 'O Mounjaro é o nome de marca da tirzepatida. Se você está buscando Mounjaro em Florianópolis, este artigo explica o que está disponível e o que envolve iniciar o tratamento.',
     category: 'Medicamentos',
@@ -777,35 +806,35 @@ export const POSTS: Post[] = [
     ],
     content: `
 <div class="resposta"><strong>Resposta rápida:</strong> Mounjaro é o nome comercial da tirzepatida, injetável semanal da Eli Lilly aprovado pela Anvisa para diabetes tipo 2 e obesidade. Quem busca Mounjaro em Florianópolis encontra prescrição e acompanhamento com a Dra. Isabel Aragão (CRM-SC 26139) em São José, com avaliação por bioimpedância antes de qualquer receita. <a href="/blog/quanto-tempo-mounjaro-faz-efeito">Veja em quanto tempo ele faz efeito</a>.</div>
-<p>O Mounjaro é o nome de marca da tirzepatida — medicamento injetável desenvolvido pelo laboratório Eli Lilly para o tratamento de obesidade e diabetes tipo 2. Se você está buscando Mounjaro em Florianópolis ou na Grande Florianópolis, este artigo explica o que está disponível e o que envolve iniciar o tratamento.</p>
+<p>O Mounjaro é o nome de marca da tirzepatida, medicamento injetável desenvolvido pelo laboratório Eli Lilly para o tratamento de obesidade e diabetes tipo 2. Se você está buscando Mounjaro em Florianópolis ou na Grande Florianópolis, este artigo explica o que está disponível e o que envolve iniciar o tratamento.</p>
 <h2>Mounjaro e tirzepatida: é o mesmo medicamento</h2>
-<p>Sim. Mounjaro é o nome comercial — a molécula ativa é a tirzepatida. As duas denominações circulam: médicos e pacientes com mais familiaridade com a literatura científica tendem a usar "tirzepatida"; a maioria dos pacientes busca pelo nome de marca. É importante saber isso porque na receita médica e na farmácia podem aparecer ambos os nomes.</p>
+<p>Sim. Mounjaro é o nome comercial, a molécula ativa é a tirzepatida. As duas denominações circulam: médicos e pacientes com mais familiaridade com a literatura científica tendem a usar "tirzepatida"; a maioria dos pacientes busca pelo nome de marca. É importante saber isso porque na receita médica e na farmácia podem aparecer ambos os nomes.</p>
 <h2>Como o Mounjaro funciona</h2>
-<p>A tirzepatida/Mounjaro age como agonista dual de GLP-1 e GIP — dois hormônios produzidos pelo intestino após as refeições. Essa ação dupla distingue o Mounjaro de medicamentos que atuam apenas no GLP-1. Na prática:</p>
+<p>A tirzepatida/Mounjaro age como agonista dual de GLP-1 e GIP, dois hormônios produzidos pelo intestino após as refeições. Essa ação dupla distingue o Mounjaro de medicamentos que atuam apenas no GLP-1. Na prática:</p>
 <ul>
-  <li>Reduz a fome de forma significativa — a pessoa sente menos vontade de comer e se satisfaz mais rápido nas refeições</li>
-  <li>Retarda o esvaziamento do estômago — prolongando a saciedade após comer</li>
+  <li>Reduz a fome de forma significativa, a pessoa sente menos vontade de comer e se satisfaz mais rápido nas refeições</li>
+  <li>Retarda o esvaziamento do estômago, prolongando a saciedade após comer</li>
   <li>Melhora a resposta à insulina e o controle glicêmico</li>
   <li>Atua em regiões do cérebro relacionadas ao apetite</li>
 </ul>
-<p>Os ensaios clínicos mostraram reduções médias de 15% a 22% do peso corporal em 72 semanas — com manutenção dos resultados enquanto o tratamento continua.</p>
+<p>Os ensaios clínicos mostraram reduções médias de 15% a 22% do peso corporal em 72 semanas, com manutenção dos resultados enquanto o tratamento continua.</p>
 <h2>Quem pode usar o Mounjaro</h2>
 <p>A indicação é para adultos com IMC igual ou superior a 30, ou com IMC entre 27 e 30 associado a condições como diabetes tipo 2, hipertensão ou dislipidemia. A avaliação médica define se há indicação e identifica eventuais contraindicações antes de qualquer prescrição.</p>
 <!--CTA-->
 <h2>O que envolve o tratamento</h2>
-<p>O Mounjaro é aplicado uma vez por semana por via subcutânea — geralmente no abdômen, coxa ou braço. O tratamento começa na dose mais baixa e sobe gradualmente ao longo de semanas, o que permite que o organismo se adapte e reduz os efeitos colaterais gastrointestinais comuns no início (náusea, desconforto).</p>
-<p>O tratamento exige acompanhamento médico regular para ajuste de dose, monitoramento de composição corporal por bioimpedância e avaliação periódica de exames. O Mounjaro é um recurso dentro de um plano de tratamento — não funciona de forma isolada a longo prazo.</p>
+<p>O Mounjaro é aplicado uma vez por semana por via subcutânea, geralmente no abdômen, coxa ou braço. O tratamento começa na dose mais baixa e sobe gradualmente ao longo de semanas, o que permite que o organismo se adapte e reduz os efeitos colaterais gastrointestinais comuns no início (náusea, desconforto).</p>
+<p>O tratamento exige acompanhamento médico regular para ajuste de dose, monitoramento de composição corporal por bioimpedância e avaliação periódica de exames. O Mounjaro é um recurso dentro de um plano de tratamento, não funciona de forma isolada a longo prazo.</p>
 <h2>Sobre a compra sem prescrição</h2>
 <p>O Mounjaro/tirzepatida é um medicamento de uso controlado. A compra sem receita médica válida é irregular e, mais importante, arriscada: sem avaliação prévia não há como confirmar a indicação, identificar contraindicações nem saber qual dose é adequada para o caso. O tratamento iniciado sem acompanhamento costuma gerar resultados menores e riscos maiores.</p>
 <h2>Onde encontrar médica para Mounjaro em Florianópolis</h2>
-<p>A Dra. Isabel Aragão (CRM-SC 26139) atende em São José/SC com foco em emagrecimento e obesidade. Na consulta inicial é feita uma avaliação completa — bioimpedância e histórico de saúde — para definir se o Mounjaro/tirzepatida é a opção mais adequada para o seu caso e iniciar o tratamento com segurança. O atendimento também está disponível online para pacientes de outras regiões do Brasil.</p>`,
+<p>A Dra. Isabel Aragão (CRM-SC 26139) atende em São José/SC com foco em emagrecimento e obesidade. Na consulta inicial é feita uma avaliação completa, bioimpedância e histórico de saúde, para definir se o Mounjaro/tirzepatida é a opção mais adequada para o seu caso e iniciar o tratamento com segurança. O atendimento também está disponível online para pacientes de outras regiões do Brasil.</p>`,
   },
   {
     slug: 'ozempic-florianopolis-prescricao',
     num: 17,
-    title: 'Ozempic em Florianópolis — Médico para Prescrição, Acompanhamento e Alternativas ao Tratamento',
+    title: 'Ozempic em Florianópolis: Médica para Prescrição e Acompanhamento',
     shortTitle: 'Ozempic em Florianópolis',
-    intro: 'Se você está procurando Ozempic em Florianópolis — para iniciar, continuar ou entender as opções de tratamento —, este artigo traz o que você precisa saber.',
+    intro: 'Se você está procurando Ozempic em Florianópolis, para iniciar, continuar ou entender as opções de tratamento , este artigo traz o que você precisa saber.',
     category: 'Medicamentos',
     readTime: '5 min',
     date: 'Julho 2026',
@@ -819,25 +848,25 @@ export const POSTS: Post[] = [
     ],
     content: `
 <div class="resposta"><strong>Resposta rápida:</strong> Ozempic é a semaglutida da Novo Nordisk, aprovada para diabetes tipo 2 e usada, com avaliação individual, no tratamento da obesidade; o Wegovy é a mesma substância registrada para obesidade. Em Florianópolis e São José, a Dra. Isabel Aragão (CRM-SC 26139) avalia se a semaglutida, a tirzepatida ou outro recurso é o mais indicado e acompanha o tratamento. <a href="/blog/tema/semaglutida">Guia sobre semaglutida</a>.</div>
-<p>O Ozempic é um dos medicamentos injetáveis mais buscados para emagrecimento no Brasil. Se você está procurando Ozempic em Florianópolis — para iniciar o tratamento, continuar com acompanhamento médico adequado ou entender as opções disponíveis —, este artigo traz o que você precisa saber.</p>
+<p>O Ozempic é um dos medicamentos injetáveis mais buscados para emagrecimento no Brasil. Se você está procurando Ozempic em Florianópolis, para iniciar o tratamento, continuar com acompanhamento médico adequado ou entender as opções disponíveis , este artigo traz o que você precisa saber.</p>
 <h2>O que é o Ozempic</h2>
-<p>O Ozempic é o nome de marca da semaglutida, desenvolvido pelo laboratório Novo Nordisk. Foi aprovado originalmente para o tratamento de diabetes tipo 2, mas tornou-se amplamente conhecido pelo efeito de redução de peso. A semaglutida age como agonista de GLP-1 — um hormônio intestinal que sinaliza saciedade ao cérebro, retarda o esvaziamento gástrico e melhora o controle glicêmico.</p>
+<p>O Ozempic é o nome de marca da semaglutida, desenvolvido pelo laboratório Novo Nordisk. Foi aprovado originalmente para o tratamento de diabetes tipo 2, mas tornou-se amplamente conhecido pelo efeito de redução de peso. A semaglutida age como agonista de GLP-1, um hormônio intestinal que sinaliza saciedade ao cérebro, retarda o esvaziamento gástrico e melhora o controle glicêmico.</p>
 <h2>Ozempic e Wegovy: qual a diferença</h2>
-<p>A semaglutida existe em duas formulações com indicações distintas: o Ozempic (doses de até 2 mg) foi aprovado para diabetes tipo 2; o Wegovy (doses de até 2,4 mg) foi aprovado especificamente para obesidade. O princípio ativo é o mesmo — a diferença está na dose máxima e na indicação formal. Na prática clínica, o Ozempic é utilizado para tratamento de obesidade em muitos contextos, uso que exige avaliação individualizada pelo médico prescritor.</p>
+<p>A semaglutida existe em duas formulações com indicações distintas: o Ozempic (doses de até 2 mg) foi aprovado para diabetes tipo 2; o Wegovy (doses de até 2,4 mg) foi aprovado especificamente para obesidade. O princípio ativo é o mesmo, a diferença está na dose máxima e na indicação formal. Na prática clínica, o Ozempic é utilizado para tratamento de obesidade em muitos contextos, uso que exige avaliação individualizada pelo médico prescritor.</p>
 <h2>Ozempic versus tirzepatida (Mounjaro)</h2>
-<p>A tirzepatida (Mounjaro) é um medicamento mais recente que age em dois receptores — GLP-1 e GIP —, enquanto a semaglutida (Ozempic/Wegovy) age apenas no GLP-1. Os estudos comparativos mostram que a tirzepatida tende a produzir reduções de peso maiores em média, mas a escolha entre os dois depende do histórico clínico, tolerância, custo e disponibilidade de cada paciente — uma decisão médica, não de preferência pessoal.</p>
+<p>A tirzepatida (Mounjaro) é um medicamento mais recente que age em dois receptores, GLP-1 e GIP , enquanto a semaglutida (Ozempic/Wegovy) age apenas no GLP-1. Os estudos comparativos mostram que a tirzepatida tende a produzir reduções de peso maiores em média, mas a escolha entre os dois depende do histórico clínico, tolerância, custo e disponibilidade de cada paciente, uma decisão médica, não de preferência pessoal.</p>
 <!--CTA-->
 <h2>Por que o Ozempic exige prescrição e acompanhamento</h2>
 <p>O Ozempic é um medicamento de uso controlado. Para além da obrigatoriedade legal da receita, o acompanhamento médico é necessário por razões clínicas concretas:</p>
 <ul>
   <li>A dose precisa ser ajustada progressivamente ao longo do tratamento</li>
   <li>Efeitos colaterais gastrointestinais são comuns no início e precisam de manejo adequado</li>
-  <li>A composição corporal deve ser monitorada — perda de gordura com preservação de músculo não é automática</li>
+  <li>A composição corporal deve ser monitorada, perda de gordura com preservação de músculo não é automática</li>
   <li>Há contraindicações que precisam ser avaliadas antes do início do tratamento</li>
 </ul>
 <p>O uso sem acompanhamento frequentemente resulta em abandono por efeitos colaterais, perda de massa muscular não monitorada ou resultado abaixo do esperado por ausência de um plano estruturado.</p>
 <h2>Onde encontrar médica para prescrição em Florianópolis</h2>
-<p>A Dra. Isabel Aragão (CRM-SC 26139) atende em São José/SC com foco em emagrecimento e obesidade. Na consulta inicial é feita uma avaliação completa para definir qual medicamento é mais adequado para cada caso — semaglutida, tirzepatida ou outro recurso terapêutico — e iniciar o tratamento com a estrutura de acompanhamento necessária. O atendimento também está disponível online para pacientes de outras regiões do Brasil.</p>`,
+<p>A Dra. Isabel Aragão (CRM-SC 26139) atende em São José/SC com foco em emagrecimento e obesidade. Na consulta inicial é feita uma avaliação completa para definir qual medicamento é mais adequado para cada caso, semaglutida, tirzepatida ou outro recurso terapêutico, e iniciar o tratamento com a estrutura de acompanhamento necessária. O atendimento também está disponível online para pacientes de outras regiões do Brasil.</p>`,
   },
   {
     slug: 'clinica-emagrecimento-sao-jose-sc',
@@ -859,21 +888,21 @@ export const POSTS: Post[] = [
     ],
     content: `
 <div class="resposta"><strong>Resposta rápida:</strong> a clínica de emagrecimento da <strong>Dra. Isabel Aragão (CRM-SC 26139)</strong> fica no Kennedy Towers, bairro Campinas, em São José/SC, e atende de segunda a sexta. O tratamento começa com consulta de 90 minutos e bioimpedância, antes de qualquer prescrição; a equipe tem enfermeira para as aplicações de injetáveis. Agende pelo WhatsApp <a href="https://wa.me/5548991593468">(48) 99159-3468</a>.</div>
-<p>Se você está pesquisando clínica de emagrecimento em São José/SC ou na Grande Florianópolis, provavelmente já percebeu que a oferta é variada — e que as diferenças entre uma clínica e outra vão muito além do preço. Saber o que avaliar pode poupar meses de tratamento inadequado.</p>
+<p>Se você está pesquisando clínica de emagrecimento em São José/SC ou na Grande Florianópolis, provavelmente já percebeu que a oferta é variada, e que as diferenças entre uma clínica e outra vão muito além do preço. Saber o que avaliar pode poupar meses de tratamento inadequado.</p>
 <h2>O que é uma clínica de emagrecimento</h2>
-<p>Uma clínica de emagrecimento é um espaço de saúde que oferece tratamento médico para perda de peso. Isso pode envolver avaliação clínica, exames, prescrição de medicamentos quando indicada e acompanhamento de composição corporal. O que diferencia uma clínica de qualidade não é o espaço físico nem a lista de serviços — é a abordagem. Tratamento sério de emagrecimento começa com avaliação, não com prescrição.</p>
+<p>Uma clínica de emagrecimento é um espaço de saúde que oferece tratamento médico para perda de peso. Isso pode envolver avaliação clínica, exames, prescrição de medicamentos quando indicada e acompanhamento de composição corporal. O que diferencia uma clínica de qualidade não é o espaço físico nem a lista de serviços, é a abordagem. Tratamento sério de emagrecimento começa com avaliação, não com prescrição.</p>
 <h2>O que avaliar na equipe</h2>
 <p>Verifique se o médico responsável tem CRM ativo e experiência comprovada com obesidade. Você pode confirmar qualquer CRM no site do CFM (cfm.org.br). Desconfie de clínicas que não informam claramente quem é o responsável médico pelo tratamento.</p>
 <p>A presença de enfermeiro(a) qualificado(a) na equipe é um diferencial concreto: garante suporte especializado na aplicação de medicamentos injetáveis e no acompanhamento entre consultas.</p>
 <h2>O que avaliar na abordagem clínica</h2>
 <p>Uma abordagem séria inclui, no mínimo:</p>
 <ul>
-  <li><strong>Avaliação de composição corporal:</strong> bioimpedância ou método equivalente — não apenas o peso na balança</li>
+  <li><strong>Avaliação de composição corporal:</strong> bioimpedância ou método equivalente, não apenas o peso na balança</li>
   <li><strong>Avaliação antes da prescrição:</strong> exames, histórico de saúde e condições associadas</li>
   <li><strong>Plano individualizado:</strong> não um protocolo único para todos os pacientes</li>
   <li><strong>Acompanhamento regular:</strong> revisitas com ajuste do plano conforme a resposta de cada paciente</li>
 </ul>
-<p>Se a proposta chega antes da avaliação — pacote já definido, medicamento prescrito sem exames —, é um sinal de alerta.</p>
+<p>Se a proposta chega antes da avaliação, pacote já definido, medicamento prescrito sem exames , é um sinal de alerta.</p>
 <!--CTA-->
 <h2>Red flags: o que evitar</h2>
 <ul>
@@ -891,8 +920,8 @@ export const POSTS: Post[] = [
   <li>"Como o plano é ajustado se o resultado não estiver vindo?"</li>
 </ul>
 <p>Respostas vagas ou evasivas a essas perguntas já dizem muito sobre o que esperar do tratamento.</p>
-<h2>Clínica de emagrecimento em São José/SC — o que a Dra. Isabel Aragão oferece</h2>
-<p>A Dra. Isabel Aragão (CRM-SC 26139) atende em São José/SC com foco exclusivo em emagrecimento e obesidade. O tratamento começa com avaliação completa — bioimpedância e histórico detalhado de saúde — antes de qualquer decisão de plano. O acompanhamento é feito com revisitas regulares e ajuste contínuo conforme a evolução de cada paciente. A equipe inclui a Enf. Maria Fernanda Loccioni (COREN/SC 441029), responsável pelas aplicações de medicamentos injetáveis. O atendimento também está disponível online.</p>
+<h2>Clínica de emagrecimento em São José/SC, o que a Dra. Isabel Aragão oferece</h2>
+<p>A Dra. Isabel Aragão (CRM-SC 26139) atende em São José/SC com foco exclusivo em emagrecimento e obesidade. O tratamento começa com avaliação completa, bioimpedância e histórico detalhado de saúde, antes de qualquer decisão de plano. O acompanhamento é feito com revisitas regulares e ajuste contínuo conforme a evolução de cada paciente. A equipe inclui a Enf. Maria Fernanda Loccioni (COREN/SC 441029), responsável pelas aplicações de medicamentos injetáveis. O atendimento também está disponível online.</p>
 <h2>Onde fica a clínica em São José</h2>
 <p>A clínica da Dra. Isabel Aragão fica no <strong>Kennedy Towers, Av. Mal. Castelo Branco, 65, Sala 1102 B, bairro Campinas, São José/SC</strong> (CEP 88101-020), vizinho ao Kobrasol. Atendimento de <strong>segunda a sexta, das 8h às 18h</strong>, com hora marcada. Agendamento pelo WhatsApp <a href="https://wa.me/5548991593468">(48) 99159-3468</a>. Veja a localização no <a href="https://maps.google.com/?cid=12061819971878830027" rel="noopener">Google Maps</a>.</p>
 <p>Recebemos pacientes de todos os bairros de São José (Campinas, Kobrasol, Barreiros, Forquilhinhas, Fazenda Santo Antônio, Praia Comprida, Bela Vista, Roçado, Areias, Serraria) e das cidades vizinhas: <a href="/blog/medica-emagrecimento-florianopolis">Florianópolis</a>, <a href="/blog/medica-emagrecimento-palhoca">Palhoça</a> e <a href="/blog/medica-emagrecimento-biguacu">Biguaçu</a>. Quem não pode vir presencialmente pode fazer o acompanhamento online; a bioimpedância, por exigir o aparelho, é sempre presencial.</p>
@@ -903,7 +932,7 @@ export const POSTS: Post[] = [
     num: 19,
     title: 'Lipedema: Estágios, Sintomas e Tratamento (Diagnóstico em Florianópolis e São José)',
     shortTitle: 'Lipedema em Florianópolis',
-    intro: 'O lipedema é frequentemente confundido com obesidade — e permanece sem diagnóstico por anos. Se você mora em Florianópolis e suspeita da condição, este artigo explica o que é e o que o tratamento oferece.',
+    intro: 'O lipedema é frequentemente confundido com obesidade, e permanece sem diagnóstico por anos. Se você mora em Florianópolis e suspeita da condição, este artigo explica o que é e o que o tratamento oferece.',
     category: 'Saúde',
     readTime: '9 min',
     date: 'Julho 2026',
@@ -998,7 +1027,7 @@ export const POSTS: Post[] = [
   {
     slug: 'aplicacao-injecao-emagrecer-sao-jose',
     num: 20,
-    title: 'Aplicação de Injeção para Emagrecer em São José/SC — Como Funciona na Clínica',
+    title: 'Aplicação de Injeção para Emagrecer em São José/SC: Como Funciona',
     shortTitle: 'Aplicação de Injeção para Emagrecer',
     intro: 'Os medicamentos injetáveis para emagrecimento são aplicados semanalmente. Muitos pacientes preferem fazer a aplicação na clínica, especialmente no início. Veja como funciona em São José/SC.',
     category: 'Tratamento',
@@ -1015,16 +1044,16 @@ export const POSTS: Post[] = [
     ],
     content: `
 <div class="resposta"><strong>Resposta rápida:</strong> em São José/SC, a aplicação de injeção para emagrecer (tirzepatida ou semaglutida) é feita na clínica da <strong>Dra. Isabel Aragão (CRM-SC 26139)</strong>, no Kennedy Towers, bairro Campinas, pela <strong>Enf. Maria Fernanda Loccioni</strong>. A aplicação é semanal, subcutânea, e sempre acompanha prescrição e acompanhamento médico. Agende pelo WhatsApp <a href="https://wa.me/5548991593468">(48) 99159-3468</a>.</div>
-<p>Os medicamentos injetáveis para emagrecimento — os análogos de GLP-1 e GIP como tirzepatida e semaglutida — são aplicados uma vez por semana. Muitos pacientes preferem ou precisam fazer a aplicação na clínica. Este artigo explica como funciona esse processo em São José/SC e o que esperar de cada visita.</p>
+<p>Os medicamentos injetáveis para emagrecimento, os análogos de GLP-1 e GIP como tirzepatida e semaglutida, são aplicados uma vez por semana. Muitos pacientes preferem ou precisam fazer a aplicação na clínica. Este artigo explica como funciona esse processo em São José/SC e o que esperar de cada visita.</p>
 <h2>Quais medicamentos são aplicados por injeção</h2>
 <p>A classe de medicamentos mais utilizada atualmente para emagrecimento por via injetável inclui:</p>
 <ul>
-  <li><strong>Tirzepatida</strong> (nome de marca Mounjaro) — agonista dual GLP-1/GIP, aplicação semanal</li>
-  <li><strong>Semaglutida</strong> (nomes de marca Ozempic e Wegovy) — agonista de GLP-1, aplicação semanal</li>
+  <li><strong>Tirzepatida</strong> (nome de marca Mounjaro), agonista dual GLP-1/GIP, aplicação semanal</li>
+  <li><strong>Semaglutida</strong> (nomes de marca Ozempic e Wegovy), agonista de GLP-1, aplicação semanal</li>
 </ul>
-<p>Ambos são administrados por via subcutânea — uma agulha fina é inserida sob a pele, não no músculo. A aplicação é rápida, com canetas aplicadoras (pen) projetadas para mínimo desconforto e facilidade de uso.</p>
+<p>Ambos são administrados por via subcutânea, uma agulha fina é inserida sob a pele, não no músculo. A aplicação é rápida, com canetas aplicadoras (pen) projetadas para mínimo desconforto e facilidade de uso.</p>
 <h2>Autoaplicação versus aplicação na clínica</h2>
-<p>A maioria dos pacientes aprende a se autoaplicar. As canetas aplicadoras são projetadas para uso domiciliar — e o treinamento de como manusear, armazenar e aplicar corretamente faz parte do protocolo de início do tratamento. Para muitas pessoas, a autoaplicação é prática e funciona bem ao longo do tempo.</p>
+<p>A maioria dos pacientes aprende a se autoaplicar. As canetas aplicadoras são projetadas para uso domiciliar, e o treinamento de como manusear, armazenar e aplicar corretamente faz parte do protocolo de início do tratamento. Para muitas pessoas, a autoaplicação é prática e funciona bem ao longo do tempo.</p>
 <p>A aplicação na clínica é uma alternativa válida para quem:</p>
 <ul>
   <li>Tem insegurança ou dificuldade com a autoaplicação</li>
@@ -1038,14 +1067,14 @@ export const POSTS: Post[] = [
 <ul>
   <li>Confirmação da dose prescrita pela médica</li>
   <li>Verificação do armazenamento correto do medicamento (tirzepatida e semaglutida devem ser mantidos refrigerados entre 2°C e 8°C)</li>
-  <li>Orientação sobre o local de aplicação e rodízio de regiões — importante para evitar lipodistrofia local</li>
+  <li>Orientação sobre o local de aplicação e rodízio de regiões, importante para evitar lipodistrofia local</li>
   <li>Aplicação subcutânea com técnica adequada</li>
   <li>Registro da aplicação e orientações pós-aplicação</li>
 </ul>
 <h2>O que esperar após a aplicação</h2>
-<p>Na maior parte dos casos, a aplicação é bem tolerada. Um leve desconforto local e passageiro pode ocorrer nas primeiras doses. Os efeitos do medicamento — redução do apetite, saciedade mais rápida — costumam se manifestar nas horas ou dias seguintes. Sintomas gastrointestinais (náusea, desconforto) são mais comuns nas primeiras semanas e tendem a diminuir com o tempo e o ajuste progressivo de dose.</p>
+<p>Na maior parte dos casos, a aplicação é bem tolerada. Um leve desconforto local e passageiro pode ocorrer nas primeiras doses. Os efeitos do medicamento, redução do apetite, saciedade mais rápida, costumam se manifestar nas horas ou dias seguintes. Sintomas gastrointestinais (náusea, desconforto) são mais comuns nas primeiras semanas e tendem a diminuir com o tempo e o ajuste progressivo de dose.</p>
 <h2>Aplicação e acompanhamento: por que os dois andam juntos</h2>
-<p>A aplicação do medicamento é um componente do tratamento — não o tratamento completo. O acompanhamento médico regular com a Dra. Isabel permite ajustar a dose conforme a resposta, monitorar a composição corporal por bioimpedância e avaliar a evolução dos indicadores de saúde. A aplicação isolada, sem esse suporte, tende a gerar resultados menores e sem sustentabilidade ao longo do tempo.</p>
+<p>A aplicação do medicamento é um componente do tratamento, não o tratamento completo. O acompanhamento médico regular com a Dra. Isabel permite ajustar a dose conforme a resposta, monitorar a composição corporal por bioimpedância e avaliar a evolução dos indicadores de saúde. A aplicação isolada, sem esse suporte, tende a gerar resultados menores e sem sustentabilidade ao longo do tempo.</p>
 <p>Para pacientes que já têm prescrição de outro médico e buscam o serviço de aplicação: entre em contato com a clínica para verificar disponibilidade e protocolos.</p>
 <h2>Onde fica a clínica em São José</h2>
 <p>A clínica da Dra. Isabel Aragão fica no <strong>Kennedy Towers, Av. Mal. Castelo Branco, 65, Sala 1102 B, bairro Campinas, São José/SC</strong> (CEP 88101-020), vizinho ao Kobrasol. Atendimento de <strong>segunda a sexta, das 8h às 18h</strong>, com hora marcada. Agendamento pelo WhatsApp <a href="https://wa.me/5548991593468">(48) 99159-3468</a>. Veja a localização no <a href="https://maps.google.com/?cid=12061819971878830027" rel="noopener">Google Maps</a>.</p>
@@ -1635,15 +1664,18 @@ export const POSTS: Post[] = [
   {
     slug: 'quanto-emagrece-com-injetavel',
     num: 33,
-    title: 'Quanto Dá pra Emagrecer com Injetável (Mounjaro, Ozempic, Tirzepatida)?',
-    shortTitle: 'Quanto Emagrece com Injetável',
+    title: 'Mounjaro Emagrece Quantos Quilos? Por Semana, por Mês e por Dose',
+    shortTitle: 'Mounjaro Emagrece Quantos Quilos',
     intro: 'É a pergunta número um de quem pensa em usar um injetável pra emagrecer. A resposta honesta: depende, é individual, e não é promessa. Mas dá pra explicar o que esperar de verdade.',
     category: 'Medicamentos',
-    readTime: '6 min',
+    readTime: '8 min',
     date: 'Agosto 2026',
-    metaDesc: 'Quanto dá para emagrecer com injetável: o que os estudos mostram, por que a resposta é individual e o que muda com acompanhamento médico. Dra. Isabel Aragão.',
+    metaDesc: 'Nos estudos, o Mounjaro levou a uma perda média de 15% a 21% do peso em 72 semanas. Veja em quilos por peso inicial, por mês e por dose. Não é promessa.',
     related: ['quanto-tempo-mounjaro-faz-efeito', 'perda-de-peso-saudavel-quantos-kg-por-mes', 'efeitos-colaterais-mounjaro-tirzepatida', 'mounjaro-ou-ozempic-qual-escolher'],
     faq: [
+      { q: 'Mounjaro emagrece quantos quilos por semana?', a: 'Não há um número fixo. Como referência, a média dos estudos ficou perto de 5% do peso em 3 meses, o que para 90 kg dá cerca de 0,3 a 0,5 kg por semana. No primeiro mês, na dose inicial, a perda costuma ser menor. Cada caso é avaliado em consulta.' },
+      { q: 'Mounjaro 2,5 mg emagrece quantos quilos?', a: 'A dose de 2,5 mg é de adaptação, usualmente mantida por 4 semanas conforme a bula. Nesse período a perda costuma ser pequena, em geral de 1 a 3 kg, e não perder peso também pode estar dentro do esperado.' },
+      { q: 'Mounjaro 5 mg emagrece quantos quilos?', a: 'No estudo SURMOUNT-1, quem usou 5 mg teve perda média de cerca de 15% do peso em 72 semanas. Para 100 kg, seriam cerca de 15 kg ao longo de quase um ano e meio. É média de grupo, não promessa individual.' },
       { q: 'Mounjaro emagrece quantos quilos?', a: 'Depende do peso inicial. Para uma pessoa de 100 kg, a média dos estudos (15% a 22%) representaria 15 a 22 kg ao longo de cerca de 72 semanas. É média, não promessa.' },
       { q: 'Em quanto tempo vejo resultado?', a: 'Depende do seu caso. Usualmente o apetite muda nas primeiras semanas e a balança responde mais a partir do segundo e terceiro mês, quando a dose já subiu conforme o protocolo. O acompanhamento mede isso por bioimpedância.' },
       { q: 'O que acontece se eu parar?', a: 'Sem plano de manutenção, parte do peso costuma voltar. Por isso o tratamento inclui hábitos, acompanhamento e, quando necessário, dose de manutenção.' },
@@ -1652,6 +1684,40 @@ export const POSTS: Post[] = [
     content: `
 <div class="resposta"><strong>Resposta rápida:</strong> não existe número garantido. Nos estudos, a semaglutida (Ozempic, Wegovy) levou a uma perda média próxima de 15% do peso e a tirzepatida (Mounjaro) entre 15% e 22% em pouco mais de um ano, sempre com acompanhamento e mudança de hábitos. A sua perda pode ser maior ou menor, e o que importa é perder gordura preservando músculo, o que só a bioimpedância mostra.</div>
 <p>"Mounjaro emagrece quantos quilos?" "Quanto dá pra perder com Ozempic?" É a pergunta que mais aparece de quem pensa em usar um injetável pra emagrecer. A resposta honesta tem três partes: <strong>depende, é individual, e não é promessa</strong>. Mas dá pra explicar o que esperar de verdade.</p>
+
+<h2>Mounjaro emagrece quantos quilos: a média em kg</h2>
+<p>No estudo SURMOUNT-1, com 72 semanas de tratamento, a perda média de peso foi de cerca de 15% com 5 mg, 19,5% com 10 mg e 20,9% com 15 mg. Em quilos, isso depende do peso inicial:</p>
+<table>
+  <thead><tr><th>Peso inicial</th><th>15% (média com 5 mg)</th><th>20% (média com 10 a 15 mg)</th></tr></thead>
+  <tbody>
+    <tr><td>80 kg</td><td>12 kg</td><td>16 kg</td></tr>
+    <tr><td>100 kg</td><td>15 kg</td><td>20 kg</td></tr>
+    <tr><td>120 kg</td><td>18 kg</td><td>24 kg</td></tr>
+  </tbody>
+</table>
+<p>São médias de milhares de pessoas, ao longo de quase um ano e meio, com orientação de alimentação e atividade física. Parte dos participantes perdeu bem mais, parte perdeu bem menos. Não é promessa de resultado.</p>
+
+<h2>Quantos quilos por semana e por mês</h2>
+<table>
+  <thead><tr><th>Fase</th><th>Referência dos estudos</th><th>Para quem pesa 90 kg</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Primeiro mês</strong> (dose inicial)</td><td>Perda pequena, de adaptação</td><td>1 a 3 kg no mês</td></tr>
+    <tr><td><strong>Até 3 meses</strong></td><td>Perto de 5% do peso</td><td>Cerca de 4,5 kg, ou 0,3 a 0,5 kg por semana</td></tr>
+    <tr><td><strong>Até 6 meses</strong></td><td>10% a 12% nas doses de 10 mg ou mais</td><td>9 a 11 kg no total</td></tr>
+    <tr><td><strong>12 a 18 meses</strong></td><td>15% a 21%, com estabilização</td><td>13 a 19 kg no total</td></tr>
+  </tbody>
+</table>
+<p>O ritmo não é constante: é menor no começo, maior entre o segundo e o sexto mês e diminui depois. Veja <a href="/blog/quanto-tempo-mounjaro-faz-efeito">em quanto tempo o Mounjaro faz efeito</a>.</p>
+
+<h2>Quantos quilos por dose: 2,5 mg, 5 mg, 10 mg e 15 mg</h2>
+<p>Cada caso é um caso: a dose e o ritmo de aumento dependem do histórico, de uso anterior e de reações, avaliados em consulta. Usualmente, conforme a bula e os estudos, inicia-se com 2,5 mg por 4 semanas, com aumentos a cada 4 semanas no mínimo.</p>
+<ul>
+  <li><strong>2,5 mg:</strong> dose de adaptação. Em geral de 1 a 3 kg no primeiro mês, às vezes nada.</li>
+  <li><strong>5 mg:</strong> primeira dose de tratamento. Média de cerca de 15% do peso em 72 semanas.</li>
+  <li><strong>10 mg:</strong> média de cerca de 19,5% em 72 semanas.</li>
+  <li><strong>15 mg:</strong> média de cerca de 20,9% em 72 semanas.</li>
+</ul>
+<p>Dose maior não significa resultado mais rápido para todo mundo, e nem toda pessoa precisa chegar à dose máxima.</p>
 <h2>Por que não existe um número mágico</h2>
 <p>Os injetáveis da classe GLP-1 (como a semaglutida e a tirzepatida, os princípios ativos por trás de nomes como Ozempic, Wegovy e Mounjaro) agem reduzindo o apetite e aumentando a saciedade. Mas o quanto cada pessoa perde varia bastante, porque depende de fatores que são só seus:</p>
 <ul>
