@@ -32,7 +32,7 @@ export const MEDICA = {
   cargo: 'Médica especialista em emagrecimento',
   crm: 'CRM-SC 26139',
   formacao: 'Hospital Israelita Albert Einstein',
-  temas: ['emagrecimento', 'obesidade', 'bioimpedância', 'tirzepatida', 'semaglutida', 'medicamentos injetáveis para emagrecer', 'lipedema'],
+  temas: ['emagrecimento', 'obesidade', 'bioimpedância', 'tratamento médico da obesidade', 'medicamentos injetáveis para emagrecer', 'lipedema'],
 }
 
 export const ENFERMEIRA = {

@@ -711,7 +711,8 @@ export default function Home() {
             <div>
               <div className="text-white font-semibold mb-2 text-xs tracking-wider uppercase">Temas do blog</div>
               <div className="flex flex-wrap gap-x-4 gap-y-1 mb-5">
-                {TEMAS.map((t) => (
+                {/* Sem os temas com nome de medicação: a home é o destino dos anúncios do Google, que reprova a página que cita esses nomes (30/11). */}
+                {TEMAS.filter((t) => !/mounjaro|tirzepatida|semaglutida|ozempic|wegovy/i.test(`${t.slug} ${t.nome}`)).map((t) => (
                   <Link key={t.slug} prefetch={false} href={`/blog/tema/${t.slug}`} className="hover:text-white transition-colors">{t.nome}</Link>
                 ))}
               </div>
